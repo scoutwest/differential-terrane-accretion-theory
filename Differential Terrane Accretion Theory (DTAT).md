@@ -496,18 +496,18 @@ CKDT sections used: 3 (constraints), 14.2, 21, 22, 24.6, 27.5, 36.2, 37, 38 (DE-
 
 ## 17. Figure index
 
-Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03, 05 and the right panel of 07 use hand arithmetic; the rest quote v2. **Figures 03 and 07 were redrawn on 2026-11-29 for draft 2**; the other six were drawn before the draft 2 pass and use draft 1 wording ("collision", "150 days"). The draft 1 versions of 03 and 07 are kept in `images/dead_ends/` (redrawn with `python scripts/draw_images.py --dead-ends`).
+Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03, 05 and the right panel of 07 use hand arithmetic; the rest quote v2. **All eight were redrawn on 2026-11-29 in draft 2 wording** (03 and 07 with new content; the other six relabelled). The draft 1 versions of 03 and 07 are kept in `images/dead_ends/` (redrawn with `python scripts/draw_images.py --dead-ends`).
 
 | # | File | Shows | Section |
 |---|------|-------|---------|
-| 01 | `images/01_core_idea` | Fragments before, during and after: collided ones rise, the rest stay submerged | 1, 6.3 |
+| 01 | `images/01_core_idea` | Second half of the Flood: submerged fragments slip and converge (Day 150-224); accreted crust rises, the rest stays submerged | 1, 6.3 |
 | 02 | `images/02_fragments_and_submergence` | 647 continental and 136 transitional provinces; 33.3% of the crust below sea level; correction to v1's "18%" | 4, 6.1 |
 | 03 | `images/03_energy_budget` | Energy released by the sinking land against the energy accretion needs; full separation not covered | 7.5, 7.6 |
-| 04 | `images/04_fixed_keel_crust_slip` | Cross-section of the fixed-keel crust slip: before, during, after | 8 |
-| 05 | `images/05_slip_zone_heating` | Slip-zone temperature rise against distance, stress and zone thickness | 8.2 |
-| 06 | `images/06_registration_test` | The crust-over-keel registration problem and test T1 (subtitle gives the T1 result) | 8.3-8.5 |
+| 04 | `images/04_fixed_keel_crust_slip` | Cross-section: a fragment slips over fixed keels and accretes against a craton that stays on its keel; ground left behind needs new crust only if the continents separate | 8, 9.4 |
+| 05 | `images/05_slip_zone_heating` | Slip-zone temperature rise against distance, stress and zone thickness; accretion slides shaded; DE-1 noted | 8.2 |
+| 06 | `images/06_registration_test` | Registration: craton crust sits near its keel (T1), as accretion expects; long slides (D12) would need to stop on a keel | 8.3-8.5 |
 | 07 | `images/07_what_accretion_leaves_open` | Left: H9 uncovered floor (1.08×10⁸ km²), only if separation is in the Flood (D12). Right: highest pre-slide Moho temperature allowed against slide distance, with the xenolith ranges | 8.2, 8.3, 8.6 |
-| 08 | `images/08_dtat_ckdt_interface_and_open_problems` | What each theory supplies, coloured by status, and the shared open problems (draft 1 status) | 12, 13 |
+| 08 | `images/08_dtat_ckdt_interface_and_open_problems` | CKDT sinks the land, DTAT rebuilds it: what each supplies (including the energy), coloured by status, and the shared open problems D1-D15 | 12, 13 |
 
 ---
 

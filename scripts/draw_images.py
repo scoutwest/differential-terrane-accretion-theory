@@ -45,30 +45,32 @@ def arrow(ax, p, q, color=INK, lw=2.2, style="-|>"):
 # ---------------------------------------------------------------- 01
 def fig01():
     fig, axs = plt.subplots(1, 3, figsize=(15, 5.8))
-    title(fig, "01  The core idea: many fragments, only some collide",
-          "Schematic, not to scale. Sections 1 and 6.3. Every fragment is crust; the land is already submerged (cause: CKDT).")
+    title(fig, "01  The core idea: the sunk land is rebuilt by accretion, and only part of it re-emerges",
+          "Schematic, not to scale. Sections 1 and 6.3. Second half of the Flood (Day 150-371); CKDT has already submerged the land.")
     fig.subplots_adjust(top=0.78)
     rects = [(0.2, 2.2, 1.6, 1.4), (1.9, 2.4, 1.5, 1.2), (3.5, 2.2, 1.3, 1.4),
              (0.2, 0.7, 1.2, 1.4), (1.5, 0.5, 1.7, 1.5), (3.3, 0.6, 1.5, 1.3)]
     for ax in axs:
         blank(ax, (-0.2, 6.4), (0, 4.4))
-    axs[0].set_title("Before: Pangea broken into fragments", fontsize=12)
+    axs[0].set_title("Day 150: all fragments submerged", fontsize=12)
+    for ax in axs[:2]:
+        ax.add_patch(Rectangle((-0.1, 0.1), 6.3, 4.1, fc="#cfe0ee", ec="none"))
     for (x, y, w, h) in rects:
         axs[0].add_patch(Rectangle((x, y), w, h, fc=LAND, ec=INK, lw=1.4))
-    axs[1].set_title("During: different speeds and directions", fontsize=12)
+    axs[1].set_title("Day 150-224: slip and converge", fontsize=12)
     moves = [(-0.1, 0.3), (0.3, 0.5), (0.9, 0.1), (-0.1, -0.3), (0.5, -0.2), (1.0, -0.1)]
     for (x, y, w, h), (dx, dy) in zip(rects, moves):
         axs[1].add_patch(Rectangle((x + dx * 0.9, y + dy * 0.9), w, h, fc=LAND, ec=INK, lw=1.4, alpha=0.9))
         arrow(axs[1], (x + w / 2, y + h / 2), (x + w / 2 + dx * 1.2, y + h / 2 + dy * 1.2), color=SLIP, lw=2)
-    axs[2].set_title("After: collided rise, the rest stay submerged", fontsize=12)
+    axs[2].set_title("After: accreted crust rises", fontsize=12)
     axs[2].add_patch(Rectangle((-0.1, 0.1), 5.2, 4.1, fc="#cfe0ee", ec="none"))
     axs[2].add_patch(Rectangle((0.2, 2.2), 1.4, 1.4, fc=SEA, ec=INK, lw=1.2, alpha=0.85))
     axs[2].add_patch(Rectangle((0.3, 0.6), 1.1, 1.3, fc=SEA, ec=INK, lw=1.2, alpha=0.85))
     axs[2].add_patch(Rectangle((1.8, 1.5), 1.7, 1.7, fc=LAND, ec=INK, lw=2))
     axs[2].add_patch(Polygon([[1.8, 3.2], [2.65, 4.0], [3.5, 3.2]], fc="#a9814a", ec=INK, lw=1.5))
-    axs[2].text(2.65, 2.3, "collided:\nland +\nmountains", ha="center", va="center", fontsize=10)
+    axs[2].text(2.65, 2.3, "accreted:\nland +\nmountains", ha="center", va="center", fontsize=10)
     axs[2].add_patch(Rectangle((3.9, 0.8), 1.0, 1.1, fc=SEA, ec=INK, lw=1.2, alpha=0.85))
-    axs[2].text(4.4, 0.65, "missed:\nsubmerged", ha="center", va="top", fontsize=9)
+    axs[2].text(4.4, 0.65, "not accreted:\nsubmerged", ha="center", va="top", fontsize=9)
     axs[2].text(0.9, 2.9, "submerged", ha="center", fontsize=9, color="white")
     save(fig, "01_core_idea")
 
@@ -76,7 +78,7 @@ def fig01():
 # ---------------------------------------------------------------- 02
 def fig02():
     fig, (a, b) = plt.subplots(1, 2, figsize=(14, 5.8), gridspec_kw={"width_ratios": [1, 1.15]})
-    title(fig, "02  The fragments are real provinces, and a third of the crust is already under water",
+    title(fig, "02  The fragments are real provinces, and a third of the crust stays under water today",
           "Hasterok et al. (2022) provinces; ETOPO 2022 bedrock (v2 Phases 2 and 5). Sections 4 and 6.1.")
     fig.subplots_adjust(top=0.80, wspace=0.25)
     names = ["Continental\n(647 provinces)", "Transitional\n(136 provinces)"]
@@ -137,8 +139,8 @@ def fig03_dead_end():  # Dead End DE-2 (draft 1 figure 03)
 # ---------------------------------------------------------------- 04
 def fig04():
     fig, axs = plt.subplots(3, 1, figsize=(13, 10.8))
-    title(fig, "04  The new hypothesis: crust slips at the Moho over fixed keels",
-          "Cross-section schematic, not to scale; idea from 2026-11-25, untested. Section 8.", ysub=0.95)
+    title(fig, "04  The mechanism: crust slips at the Moho over fixed keels and accretes against the cratons",
+          "Cross-section schematic, not to scale. Idea from 2026-11-25; tests T1 and T2 run (Sections 8.5-8.6). Section 8.", ysub=0.95)
     fig.subplots_adjust(top=0.86, hspace=0.3, bottom=0.07)
     keels = [(0.6, 3.6, "keel A"), (8.4, 11.4, "keel B")]
     for ax in axs:
@@ -153,17 +155,21 @@ def fig04():
         ax.add_patch(Rectangle((x0, 1.12), x1 - x0, 0.9, fc=fc, ec=INK, lw=1.4))
         ax.text((x0 + x1) / 2, 1.57, label, ha="center", va="center", fontsize=10)
 
-    axs[0].set_title("Before: the crust fragment sits over keel A", fontsize=12, loc="left")
+    for ax in axs:
+        crust(ax, 8.6, 11.8, "craton (stays on keel B)", fc="#c2b39a")
+    axs[0].set_title("Day 150: a submerged crust fragment sits over keel A", fontsize=12, loc="left")
     crust(axs[0], 0.4, 3.8, "crust fragment")
     axs[1].set_title("During: it shears off at the Moho and slides; the slip layer is the only place that heats", fontsize=12, loc="left")
     crust(axs[1], 4.2, 7.6, "crust fragment (sliding)", fc="#d9cdb0")
     arrow(axs[1], (4.4, 2.45), (7.4, 2.45), color=SLIP)
-    axs[1].text(9.0, 2.6, "dissipation only in the thin\nslip layer at ~35 km", fontsize=10, color=SLIP, ha="center")
-    axs[2].set_title("After: it has swapped keel A for keel B; the vacated ground is bare or needs new crust (H9)", fontsize=12, loc="left")
-    crust(axs[2], 8.0, 11.8, "crust fragment on keel B")
+    axs[1].text(9.0, 2.6, "dissipation only in the thin\nslip layer at ~35 km", fontsize=10, color=SLIP, ha="center", va="bottom")
+    axs[2].set_title("By Day 224: it accretes against the craton, thickens and rises (Section 9.4)", fontsize=12, loc="left")
+    axs[2].add_patch(Rectangle((6.2, 1.12), 2.4, 1.5, fc=CRUST, ec=INK, lw=1.4))
+    axs[2].add_patch(Polygon([[6.2, 2.62], [7.4, 3.2], [8.6, 2.62]], fc="#a9814a", ec=INK, lw=1.4))
+    axs[2].text(7.4, 1.8, "accreted,\nthickened", ha="center", va="center", fontsize=10)
     axs[2].add_patch(Rectangle((0.6, 1.12), 3.0, 0.9, fc="none", ec=BAD, lw=1.6, ls="--"))
-    axs[2].text(2.1, 1.57, "keel A: new crust\nor bare mantle?", ha="center", va="center", fontsize=9.5, color=BAD)
-    axs[2].text(5.8, 2.5, "P9 / H11 met: every craton sits on a keel,\nbut not the keel it started on", fontsize=10, color=GOOD, ha="center")
+    axs[2].text(2.1, 1.57, "ground left behind: new crust\nonly if the continents separate (D12)", ha="center", va="center", fontsize=9, color=BAD)
+    axs[2].text(4.9, 2.55, "P9 / H11 met: the craton\nstays on its keel", fontsize=10, color=GOOD, ha="center")
     handles = [Rectangle((0, 0), 1, 1, fc=KEEL), Rectangle((0, 0), 1, 1, fc=SLIP), Rectangle((0, 0), 1, 1, fc=CRUST)]
     fig.legend(handles, ["keel (stays put)", "slip layer at the Moho", "crust (moves)"],
                loc="lower center", ncol=3, frameon=False, fontsize=11)
@@ -181,8 +187,10 @@ def fig05():
              (1.0, 3, "#c8902c", "1 MPa, 3 km zone"), (1.0, 1, "#b03a2e", "1 MPa, 1 km zone")]
     for tau, h, c, lab in cases:
         ax.plot(d, [tau * 1e6 * x * 1e3 / (2.7e6 * h * 1e3) for x in d], color=c, lw=2.6, label=lab)
-    for x, lab in [(500, "500 km"), (931, "931 km\nmedian misfit"), (1900, "1,900 km\nhalf the opening"),
-                   (3841, "3,841 km\nmean path")]:
+    ax.axvspan(0, 300, color="#cfe6d5", alpha=0.5, zorder=0)
+    ax.text(150, 1500, "accretion\nslides", va="top", ha="center", fontsize=9.5, color=GOOD)
+    for x, lab in [(500, "500 km"), (931, "931 km\nmedian misfit"), (1900, "1,900 km\nhalf of separation"),
+                   (3841, "3,841 km\nfull separation (D12)")]:
         ax.axvline(x, color="#999", lw=1, ls=":")
         ax.text(x, 1540, lab, fontsize=9, ha="center", va="top", color="#444")
     ax.set_xlim(0, 3950)
@@ -191,9 +199,9 @@ def fig05():
     ax.set_ylabel("Temperature rise of the slip zone (K)")
     ax.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.01, 0.80), fontsize=11)
     ax.spines[["top", "right"]].set_visible(False)
-    ax.text(0.99, 0.43, "For comparison, v2: shearing the asthenosphere at\n0.30 m/s needs 37-951 MPa and heats the layer\n180-9,200 K (350-8,900 × budget B). Ruled out.",
+    ax.text(0.99, 0.43, "Dead End DE-1: shearing the whole lithosphere through\nthe asthenosphere (37-951 MPa, 350-8,900 × B) moves\nthe keels, which this model holds fixed.",
             transform=ax.transAxes, ha="right", fontsize=10, color=BAD)
-    ax.text(0.01, 0.50, "T2 (Section 8.6): staying under the heat cap needs\npore fluid within 0.02-0.3% of the rock load.",
+    ax.text(0.01, 0.50, "T2 (Section 8.6): τ of 1 MPa or less needs pore fluid\nwithin about 0.02-1% of the rock load.",
             transform=ax.transAxes, ha="left", fontsize=10, color="#555")
     save(fig, "05_slip_zone_heating")
 
@@ -201,8 +209,8 @@ def fig05():
 # ---------------------------------------------------------------- 06
 def fig06():
     fig, axs = plt.subplots(1, 3, figsize=(15, 5.8))
-    title(fig, "06  The hardest test: does craton crust sit over a keel of the same outline?",
-          "Map-view schematic, not to scale. Section 8.3 (item 1) and test T1. T1 result (Section 8.5): 67-70% of craton area on lithosphere ≥ 150 km, against 36-42% for random landing (two models).")
+    title(fig, "06  Registration: craton crust sits near its keel, as accretion expects",
+          "Map-view schematic, not to scale. Sections 8.3 (item 1) and 8.5. T1: 67-70% of craton area on lithosphere ≥ 150 km, against 36-42% for random landing (two models).")
     fig.subplots_adjust(top=0.78)
     for ax in axs:
         blank(ax, (0, 10), (-0.6, 7.6))
@@ -213,13 +221,13 @@ def fig06():
     def cr(ax, x, y, w, h, ec=INK, ls="-"):
         ax.add_patch(Rectangle((x, y), w, h, fc="none", ec=ec, lw=2.5, ls=ls))
 
-    axs[0].set_title("Today: craton crust broadly over thick lithosphere (67-70%)", fontsize=11)
+    axs[0].set_title("Today: crust over thick lithosphere (67-70%)", fontsize=11)
     keel(axs[0], 1, 2, 3.6, 3)
     cr(axs[0], 1.1, 2.1, 3.4, 2.8)
     keel(axs[0], 5.8, 1.5, 3, 3.8)
     cr(axs[0], 5.9, 1.6, 2.8, 3.6)
     axs[0].text(5, 0.5, "purple = keel,  outline = crust", ha="center", fontsize=10)
-    axs[1].set_title("If crust slid over fixed keels: it must stop on one", fontsize=11)
+    axs[1].set_title("Long slides (D12) must stop on a keel", fontsize=11)
     keel(axs[1], 1, 2, 3.6, 3)
     keel(axs[1], 5.8, 1.5, 3, 3.8)
     cr(axs[1], 1.1, 2.1, 3.4, 2.8, ec=SLIP, ls="--")
@@ -228,13 +236,13 @@ def fig06():
     axs[1].text(5, 6.3, "crust slides", ha="center", fontsize=11, color=SLIP)
     axs[1].text(2.8, 1.3, "start", ha="center", fontsize=10, color=SLIP)
     axs[1].text(7.3, 0.7, "lands on keel B: match", ha="center", fontsize=10, color=GOOD)
-    axs[2].set_title("What the test can find: mis-registered outlines", fontsize=11)
+    axs[2].set_title("What T1 can find: offset outlines", fontsize=11)
     keel(axs[2], 1, 2, 3.6, 3)
     keel(axs[2], 5.8, 1.5, 3, 3.8)
     cr(axs[2], 2.6, 0.7, 3.4, 2.8, ec=BAD)
     cr(axs[2], 6.6, 3.0, 2.8, 3.4, ec=BAD)
     axs[2].text(5, 7.1, "crust offset from keel by hundreds of km", ha="center", fontsize=10, color=BAD)
-    axs[2].text(5, -0.4, "T1: 114 craton polygons compared with Afonso (2019) and LITHO1.0\nthickness models: loose match in both",
+    axs[2].text(5, -0.4, "T1 (two models): a real match that holds only\nover a few hundred km, which fits accretion",
                 ha="center", fontsize=10)
     save(fig, "06_registration_test")
 
@@ -362,8 +370,8 @@ def fig07():
 # ---------------------------------------------------------------- 08
 def fig08():
     fig, ax = plt.subplots(figsize=(14, 8.4))
-    title(fig, "08  DTAT and CKDT: who supplies what, and what is still open",
-          "Interface from DTAT Section 12 and CKDT Section 23. Green = computed in v2, amber = hypothesis or flagged number, red = open or failing.")
+    title(fig, "08  CKDT sinks the land, DTAT rebuilds it: who supplies what, and what is still open",
+          "Interface from DTAT Section 12 and CKDT Section 23. Green = computed, amber = candidate or partly shown, red = open.")
     fig.subplots_adjust(top=0.9)
     blank(ax, (0, 14), (0, 8.2))
 
@@ -371,27 +379,27 @@ def fig08():
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.04,rounding_size=0.15", fc=c, ec=INK, lw=1.4))
         ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs)
 
-    ax.text(3.0, 7.7, "CKDT (vertical)", ha="center", fontsize=14, fontweight="bold", color=KEEL)
-    ax.text(11.0, 7.7, "DTAT (sideways)", ha="center", fontsize=14, fontweight="bold", color=SLIP)
-    box(0.4, 6.2, 5.2, 1.0, "Cause of submergence:\ncollapse of a crust-base layer + released water", "#f3d7d3")
+    ax.text(3.0, 7.7, "CKDT (first half: sinking)", ha="center", fontsize=14, fontweight="bold", color=KEEL)
+    ax.text(11.0, 7.7, "DTAT (second half: accretion)", ha="center", fontsize=14, fontweight="bold", color=SLIP)
+    box(0.4, 6.2, 5.2, 1.0, "Submergence: collapse of the Moho layer\n(modes G, S, X, F); keels stay in place", "#f3d7d3")
     box(0.4, 4.9, 5.2, 1.0, "Constraints: heat budget B (1.4×10$^{26}$ J),\nwater budget H6, H1-H5, H9-H11", "#d6ead9")
-    box(0.4, 3.6, 5.2, 1.0, "Candidate slip layer:\nserpentinite layer at the crust base", "#f6e6c4")
-    box(0.4, 2.3, 5.2, 1.0, "Vent cracks along province boundaries\n(geometry only)", "#f6e6c4")
+    box(0.4, 3.6, 5.2, 1.0, "Energy: the drop releases 6-10×10$^{25}$ J\n(also wanted as cascade heat, O20)", "#f6e6c4")
+    box(0.4, 2.3, 5.2, 1.0, "Candidate slip layer:\nserpentinite layer at the crust base", "#f6e6c4")
     box(8.4, 6.2, 5.2, 1.0, "Fragments: 647 + 136 provinces; nine-block fit\n(631 of 647 fit)", "#d6ead9")
-    box(8.4, 4.9, 5.2, 1.0, "Motion: 3,841 km mean, 0.30 m/s in 150 d;\nasthenosphere drag fails (≥ 350 × B)", "#f3d7d3")
-    box(8.4, 3.6, 5.2, 1.0, "Fixed-keel crust slip over the Moho\n(T1: match real but loose, 67-70% vs 36-42%)", "#f6e6c4")
-    box(8.4, 2.3, 5.2, 1.0, "Collisions, uplift (ratio borrowed, P1), ten peaks;\nrecession: 33.3% stays submerged", "#f6e6c4")
+    box(8.4, 4.9, 5.2, 1.0, "Accretion over fixed keels; T1: cratons near\ntheir keels (67-70% vs 36-42% random)", "#f6e6c4")
+    box(8.4, 3.6, 5.2, 1.0, "Accretion needs 4-10×10$^{25}$ J;\nfull separation (D12) not covered", "#f6e6c4")
+    box(8.4, 2.3, 5.2, 1.0, "Uplift by isostasy (0.15-1 km per km added);\npeaks by Day 224; 33.3% stays submerged", "#f6e6c4")
     arrow(ax, (5.7, 6.7), (8.3, 6.7), color=KEEL, lw=2.4)
     ax.text(7.0, 6.85, "submerged land", ha="center", fontsize=9.5)
     arrow(ax, (5.7, 5.4), (8.3, 5.4), color=KEEL, lw=2.4)
     ax.text(7.0, 5.55, "limits", ha="center", fontsize=9.5)
-    arrow(ax, (5.7, 4.1), (8.3, 4.1), color=KEEL, lw=2.4, style="<|-|>")
-    ax.text(7.0, 4.25, "which side slips?", ha="center", fontsize=9.5)
-    arrow(ax, (8.3, 2.8), (5.7, 2.8), color=SLIP, lw=2.4)
-    ax.text(7.0, 2.95, "do collisions\nclose vents?", ha="center", fontsize=9.5)
-    box(0.4, 0.4, 13.2, 1.3, "Shared and open:  H9 new floor (1.08×10$^8$ km$^2$ uncovered)  ·  H10 force and energy  ·  "
-        "registration of crust over keels\norder of events (slide, collapse, collisions)  ·  lasting uplift after collision  ·  fragment paths",
-        "#f3d7d3", fs=11)
+    arrow(ax, (5.7, 4.1), (8.3, 4.1), color=KEEL, lw=2.4)
+    ax.text(7.0, 4.25, "energy", ha="center", fontsize=9.5)
+    arrow(ax, (5.7, 2.8), (8.3, 2.8), color=KEEL, lw=2.4, style="<|-|>")
+    ax.text(7.0, 2.95, "which side slips?", ha="center", fontsize=9.5)
+    box(0.4, 0.4, 13.2, 1.3, "Shared and open:  energy transfer and timing (D14)  ·  craton re-emergence (D13)  ·  slip-layer fluid support (D1)\n"
+        "ocean-floor sinking (D15)  ·  separation and new floor, only if in the Flood (D12, H9)\norder of events (D10)  ·  accretion paths (D5)  ·  lasting uplift (D4)",
+        "#f3d7d3", fs=10.5)
     save(fig, "08_dtat_ckdt_interface_and_open_problems")
 
 
