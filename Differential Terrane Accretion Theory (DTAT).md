@@ -1,6 +1,6 @@
 # Differential Terrane Accretion Theory (DTAT): rebuilding the land in the second half of a young-earth Flood model
 
-**Status:** Draft 2 (2026-11-29, streamlining pass). The goal is restated around one idea: **DTAT is the second half of the Flood. CKDT sinks the land, cratons included, by collapsing the Moho layer while the deep keels stay in place. DTAT rebuilds the landmasses and mountains from those submerged cratons by accretion. Crust slips at the Moho over the fixed keels, converges, thickens against and around the cratons, and rises. The waters "subsiding" (Genesis 8) is that accretion: land re-emerges where it is rebuilt.** Material that did not serve the goal, rested on inputs the premises forbid, or set a pass/fail gate that was wrong has been moved to **Section 18 (Dead Ends)**. Each entry keeps its original text, the reason it was moved and what would bring it back. Main effects: (1) basal drag of the whole lithosphere through the asthenosphere (old 7.2, "fails by 350 × B") is retired, because the model moves crust over keels that stay in place; (2) the closure-time table (old 7.4) is retired, because it tests nothing; (3) the borrowed 1-2% convergence-to-uplift ratio (P1) is replaced by isostasy (Section 9.4); (4) the T2 heat caps built on steady-state Moho temperatures are replaced by a stated requirement, following CKDT's Dead End DE-6; (5) DTAT's clock is now the second half of the Flood (Day 150-371, mountain tops by Day 224), not the 150 days of prevailing waters; (6) the 3,841 km Pangea breakup is kept as an open problem (D12) and is no longer a gate on accretion; (7) the energy for DTAT is stated as coming primarily from CKDT's subsidence and sideways shifts (Section 7.5, added the same day), which passes a first-order budget for accretion but not for full separation. **Legitimate problems are kept:** new ocean floor (H9), the slip layer's fluid support (T2), registration of crust over keels (T1), lasting uplift, the 33.3% of crust left submerged, the water budget, and the energy for motion (H10, now set at the distances accretion needs). Sections 8.5 and 8.6 are the dated record of tests T1 and T2. Where a verdict there was changed by this pass, the change is marked.
+**Status:** Draft 2 (2026-11-29, streamlining pass). The goal is restated around one idea: **DTAT is the second half of the Flood. CKDT sinks the land, cratons included, by collapsing the Moho layer while the deep keels stay in place. DTAT rebuilds the landmasses and mountains from those submerged cratons by accretion. Crust slips at the Moho over the fixed keels, converges, thickens against and around the cratons, and rises. The waters "subsiding" (Genesis 8) is that accretion: land re-emerges where it is rebuilt.** Material that did not serve the goal, rested on inputs the premises forbid, or set a pass/fail gate that was wrong has been moved to **Section 18 (Dead Ends)**. Each entry keeps its original text, the reason it was moved and what would bring it back. Main effects: (1) basal drag of the whole lithosphere through the asthenosphere (old 7.2, "fails by 350 × B") is retired, because the model moves crust over keels that stay in place; (2) the closure-time table (old 7.4) is retired, because it tests nothing; (3) the borrowed 1-2% convergence-to-uplift ratio (P1) is replaced by isostasy (Section 9.4); (4) the T2 heat caps built on steady-state Moho temperatures are replaced by a stated requirement, following CKDT's Dead End DE-6; (5) DTAT's clock is now the second half of the Flood (Day 150-371, mountain tops by Day 224), not the 150 days of prevailing waters; (6) the 3,841 km Pangea breakup is kept as an open problem (D12) and is no longer a gate on accretion; (7) the energy for DTAT is stated as coming primarily from CKDT's subsidence and sideways shifts (Section 7.5, added the same day), which passes a first-order budget for accretion but not for full separation; (8) more sinking than re-emerging is examined in Section 7.6: a larger Pangea fails P4 (DE-8), while deeper sinking of the submerged margins and of the ocean floor are kept as candidates. **Legitimate problems are kept:** new ocean floor (H9), the slip layer's fluid support (T2), registration of crust over keels (T1), lasting uplift, the 33.3% of crust left submerged, the water budget, and the energy for motion (H10, now set at the distances accretion needs). Sections 8.5 and 8.6 are the dated record of tests T1 and T2. Where a verdict there was changed by this pass, the change is marked.
 **Companion theory:** Cascading Keel Decoupling Theory (CKDT), `..\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md`. CKDT supplies the first half (submergence by collapse of the Moho layer, the water and the heat constraints). DTAT supplies the second half (accretion, collision, uplift and re-emergence). The interface is in Section 12.
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
@@ -135,6 +135,7 @@ All from v2 (clean-room), which re-downloaded the data from the publisher. v1 us
 | A6 | Uplift is lasting, not a transient bump | Airy isostasy matches Tibet today (9.4) | **Partly shown**: lasting if the thickened crust stays (D4) |
 | A7 | If the continents separate in the Flood: new ocean floor within H1-H3 | v2 6.2 | **Not solved** (D2, D12) |
 | A8 | The energy comes from the first half: subsidence and shifts in CKDT | budget (7.5): 6-10×10²⁵ J released, 4-10×10²⁵ J needed | **Passes to first order**; the transfer route and timing are not shown (D14) |
+| A9 | (Candidate) The ocean floor sinks in the second half, adding energy and drawing the water down | 7.2×10²⁵ J per km of floor drop; about 100 m of recession per 100 m (7.6) | **No mechanism** (D15) |
 
 ---
 
@@ -193,6 +194,32 @@ The time for a fragment to cross its own diameter says nothing about whether it 
 5. **Where the energy ends up.** Energy spent on slip ends up as heat in the slip zone at about 35 km (8.2), which stays deep (H3). Energy spent on uplift ends up as potential energy of the rebuilt land. Neither goes to the ocean quickly, so B is not the binding limit.
 
 **Limits.** Hand arithmetic (a short Python check, not saved as a script). Uniform drop over the whole area. Moving area and τ are assumed. The Tibet area and the rigid and Airy bounds are as in 9.4. No efficiency for converting the released energy into motion is known; the budget assumes it is near 100%, so a real efficiency below about 50% would fail the upper end.
+
+### 7.6 More sinking than re-emerging: a larger sinking area (added 2026-11-29, hand arithmetic, CANDIDATE)
+**Idea (user, 2026-11-29).** A huge area sinks, but only a fraction re-emerges. The energy released by the whole sinking area pays for rebuilding the part that comes back. Section 7.5 already works this way: all 2.105×10⁸ km² of continental and transitional crust sinks, and about two-thirds re-emerges. The question is whether a larger sinking area gives the margin that 7.5 lacks (an efficiency below about 50%) or covers full separation (D12). Energy per m² per km of drop, continental crust 35 km, net of water: 6.1×10¹¹ J.
+
+**Option 1: a larger Pangea (Dead End, DE-8).** The sinking area needed is:
+| Goal | Released energy | Area at 0.8 km drop | Area at 0.5 km drop |
+|------|-----------------|---------------------|---------------------|
+| Accretion at about 100% efficiency | 1×10²⁶ J | 2.1×10⁸ km² (today's; 40% of the Earth) | 1.6 × today (65%) |
+| Accretion at 50% efficiency | 2×10²⁶ J | 2.0 × today (81% of the Earth) | 3.1 × today (129%) |
+| Full separation at 1 MPa (with accretion) | 7.5×10²⁶ J | 7.3 × today (303%) | 11.7 × today (484%) |
+
+It fails P4. All the continental crust known to be under water today is already in the 2.105×10⁸ km² (Section 6). The rest of the ocean floor is oceanic crust (about 7 km of basalt, no granitic layer), so the extra continental crust is not there, and no mechanism turns continental crust into oceanic crust within the Flood. A larger Pangea would also mean a smaller pre-Flood ocean and a different water budget (CKDT Section 35). The margin case needs 81% or more of the Earth, and full separation needs more than the Earth's surface.
+
+**Option 2: the permanently submerged crust sinks further (consistent with the data).** The transitional provinces average −1,360 m today (6.1), deeper than CKDT's 0.5-0.8 km drop. Each further km over their 3.8×10¹³ m² (crust taken as 23 km, 35 km stretched by β 1.5) releases about **1.5×10²⁵ J**, so 0.5-1 km more gives 0.8-1.5×10²⁵ J, about 10-25% on top of 7.5. That is a modest gain, but it is what the observed depths already imply. Whether the extra drop happened in the Flood or before it is not known (CKDT DE-2, stretching).
+
+**Option 3: the ocean floor sinks in the second half (CANDIDATE).** Here the large area that sinks is the ocean floor, which P4 allows because it is under water today, and CKDT's P5 already allows a shallower pre-Flood ocean. Over today's ocean area (about 3.6×10¹⁴ m²), each km of floor drop:
+- releases about **7.2×10²⁵ J** from the oceanic crust (7 km, 2,900 kg/m³). Where the drop happens at depth, this is spent deep (H3);
+- releases about **1.3×10²⁵ J** from the water that falls with it (3.7 km mean depth). This part ends up as heat in the ocean and **counts against B** (about 0.1 B per km);
+- lowers sea level by about as much as the floor drops (the ocean area is about the same as the area that sinks). Each 100 m pulls 100 m of water off the land. This is recession without any land rising, and it adds to accretion;
+- happens in the second half, so the energy is released when DTAT needs it. That would remove the timing problem of 7.5 reading 3 (D14), if the energy can reach the continents. How energy released under the ocean drives slip under the land is not known.
+
+A floor drop of a few hundred metres would give about 2-3×10²⁵ J and a few hundred metres of recession. **What it needs:** a mechanism that lowers the ocean floor within the second half. One candidate is dehydration (shrinkage) of serpentinized oceanic mantle, the reservoir CKDT lists in Section 5.1 (5×10⁷ km³ of water, assumed). Its water would come out under the ocean, so it adds little to sea level (CKDT Section 35), and its heat is CKDT's O21. A trigger is also needed, and so is the reason the floor stayed up during the first half. Today's ocean depths would be the result (P10). None of this is tested (D15).
+
+**Reading.** Making Pangea larger is not the way to get more sinking than re-emerging: the crust is not there. Sinking that is already observed is: the deeper submerged margins (option 2, a small gain) and possibly the ocean floor itself (option 3). Option 3 could add energy at the right time and draw the water down at once, but it has no mechanism yet.
+
+**Limits.** Hand arithmetic (a short Python check, not saved). Uniform drops; the crust thicknesses, densities and the 3.7 km mean ocean depth are round values; the ocean area is today's. Converting released energy into motion has the same unknown efficiency as 7.5.
 
 ---
 
@@ -390,6 +417,7 @@ CKDT Section 23 holds the same table from the other side. Each file states what 
 | DTAT gives CKDT | Whether fragmented, sliding crust behaves as the venting model needs, and whether collisions close or re-open vents | Not examined |
 | DTAT gives CKDT | The slip-zone heat and the order of events (collapse, slide, collision) | Section 8.2; sequence undecided (D10) |
 | CKDT gives DTAT | The energy for the second half: potential energy released by the subsidence and the sideways shifts of the Moho layer (about 6-10×10²⁵ J for a 0.5-0.8 km drop) | Section 7.5; **shared budget** with CKDT's cascade heat (O20), so the same energy cannot be counted in both |
+| Shared | Ocean-floor sinking in the second half (DTAT 7.6, D15) and the serpentinized oceanic mantle of CKDT 5.1 and 35, whose water adds little to sea level but whose shrinkage could lower the floor | Candidate; not examined in CKDT |
 | DTAT gives CKDT | Scour (CKDT mode X) and the Moho slip may be one process: material sheared out from under the land is what the slip layer carries | Not examined |
 | Shared | The registration test, H9 and H10 | Section 8.4; both files list them |
 
@@ -413,6 +441,7 @@ CKDT Section 23 holds the same table from the other side. Each file states what 
 | D12 | **Separation.** Whether the 3,841 km opening from the fitted Pangea to today happens in the Flood, and by what. It brings H9 (D2), long slides with a landing problem (D3) and slip heat near or past the limits (8.2) | **Open; not a gate on accretion.** Owner's decision whether it belongs in DTAT's window (Section 15) |
 | D13 | **Craton re-emergence.** How the craton interiors come back up from CKDT's drop of about 0.5-0.8 km | 0.5-0.8 km of added crust on a rigid keel, 3.3-5.3 km under full isostasy (9.4); no mechanism shown (T4) |
 | D14 | **Energy transfer.** How the potential energy released by the subsidence passes into horizontal motion and uplift, and how it bridges the first and second halves (overlap or storage as fluid pressure); shared with CKDT O20, which wants the same energy as heat | Budget passes to first order (7.5); no route modelled |
+| D15 | **Ocean-floor sinking in the second half (candidate).** A mechanism (for example, shrinkage of serpentinized oceanic mantle), its trigger, why the floor stayed up in the first half, its ocean heat (counts against B), and how energy released under the ocean reaches the slip under the land | Sized only (7.6) |
 
 D7 (borrowed uplift ratio) and D9 (v1's faulty areas) are closed into DE-3 and DE-2.
 
@@ -435,6 +464,7 @@ D7 (borrowed uplift ratio) and D9 (v1's faulty areas) are closed into DE-3 and D
 | 8 | T2's heat caps used heat-flow Moho temperatures from a steady geotherm, which CKDT retired (CKDT DE-6) | Restated as a requirement (8.6); old table DE-4 |
 | 9 | Whole-lithosphere basal drag contradicted the fixed keels the model rests on | DE-1 |
 | D-D | Decision (user, 2026-11-29): the energy for DTAT comes primarily from the kinetic energy of craton subsidence and shifts during CKDT | Section 7.5. Recorded as the potential energy released by the drop, since the kinetic energy of the sinking itself is about 0.2 J/m² |
+| D-E | Idea (user, 2026-11-29): more land sinks than re-emerges, so the sunk part pays for the rest; tested as a larger Pangea | Section 7.6: a larger Pangea fails P4 (DE-8); deeper margins and ocean-floor sinking kept as candidates (D15) |
 | 10 | Sections 1, 6.3, 8.1, 8.3 and 9.2 were reworded around accretion, not removed | Draft 1 wording is in git history (commit 4682482 and earlier) |
 
 ---
@@ -445,11 +475,12 @@ D7 (borrowed uplift ratio) and D9 (v1's faulty areas) are closed into DE-3 and D
 2. **T5 accretion paths.** From v2's fitted layout and the province layer: which fragments converge on which cratons and belts, over what distances, against today's 83,400 km of collision-zone boundary and the 33,900 km of closed contacts.
 3. **T4 and D13: craton re-emergence.** Where 0.5-5 km of crust could be added to the cratons (thrust sheets, underplating, the scour material of CKDT mode X), and the isostatic response with the keel's net-density sign.
 4. **Energy transfer (D14).** A first model of how sinking blocks drive slip at their edges and by scour, with an efficiency; agree with CKDT how the released energy is split between motion and the cascade heat (O20).
-5. **Uplift path (D4) and the peaks.** From the 9.4 bounds: a relaxation estimate from rigid-keel to Airy (for P6's overshoot), and the crustal strength that holds 3-4 km of peak above the plateau.
-6. **T2 follow-up.** A fluid-supply model (dehydration rate, permeability, trapped fluid, thermal pressurisation) and the heat absorbed by dehydration; read the friction papers in full.
-7. **Re-emergence and water level** on the 0.25° ETOPO 2022 grid with CKDT's water budget and the 9.4 uplift (A1-A3, D6).
-8. **Re-verify carried numbers** as CKDT's Section 14 did (v2 logs against their scripts).
-9. **H9 (T3)**, shared with CKDT, if step 1 puts separation in the Flood.
+5. **Ocean-floor sinking (D15).** Look for a mechanism and a size: how much serpentinized oceanic mantle there is, how much it shrinks, and the heat and timing. Check whether today's ocean depths allow it (P10).
+6. **Uplift path (D4) and the peaks.** From the 9.4 bounds: a relaxation estimate from rigid-keel to Airy (for P6's overshoot), and the crustal strength that holds 3-4 km of peak above the plateau.
+7. **T2 follow-up.** A fluid-supply model (dehydration rate, permeability, trapped fluid, thermal pressurisation) and the heat absorbed by dehydration; read the friction papers in full.
+8. **Re-emergence and water level** on the 0.25° ETOPO 2022 grid with CKDT's water budget and the 9.4 uplift (A1-A3, D6).
+9. **Re-verify carried numbers** as CKDT's Section 14 did (v2 logs against their scripts).
+10. **H9 (T3)**, shared with CKDT, if step 1 puts separation in the Flood.
 
 ---
 
@@ -495,6 +526,7 @@ Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simple
 | DE-5 | v1's damped-oscillator uplift curve (ζ = 0.15) | Stylistic; v1's own search found real glacial-isostatic rebound to be monotonic | A physical relaxation model (rigid keel to Airy, 9.4) shows overshoot |
 | DE-6 | v1 items built on Merdith et al. (2021) reconstructions: 250 Ma positions of 35 conjugate pairs and their cross-validation; the 647-fragment "shared per-plate rotation" layout and Day-0 polygons; hole/overlap numbers (955 / 2,276 sq-deg); the +3.68 m water-level shift; placements of lost-continent candidates | P1 (age-based reconstruction); the hole/overlap numbers also lack latitude correction | Placement by non-age geometry (as v2's fit does) |
 | DE-7 | The 150 days of prevailing waters as DTAT's clock (speeds 0.30 m/s; "fluid trapped for 150 days") | DTAT is the second half of the Flood (D-C); its window is Day 150-371, with the mountain tops by Day 224 | D10 puts the slide in the first half, alongside the collapse |
+| DE-8 | A Pangea larger than today's continental and transitional crust, to give more sinking energy (Section 7.6, option 1) | P4: the extra continental crust is not under today's oceans; the margin case needs 81% or more of the Earth's surface, and full separation more than all of it | Continental crust is found under the ocean floor beyond the mapped 2.105×10⁸ km², or a physical way to turn continental crust into oceanic crust within the Flood is shown |
 
 ### DE-1 Basal drag in the asthenosphere
 
@@ -614,3 +646,7 @@ All are inside the 74-day window of v1 and inside the 150 days of prevailing wat
 *Original text, old H10:* **H10 (motion).** Name the energy and the weak layer that move blocks about 3,800 km in 150 days, with dissipation staying deep and below melting.
 
 *Original text, old D1:* | D1 | **H10:** a weak layer and energy source for crust moving hundreds to thousands of km in 150 days | Asthenospheric drag fails by 350× (7.2). Moho slip layer: T2 run (Section 8.6): needs pore fluid within about 0.02-0.3% of the rock load; conceivable via dehydration but no fluid-supply model yet |
+
+### DE-8 A larger Pangea
+
+New in draft 2 (2026-11-29); no earlier text. The idea, the table of areas needed and the reasons it fails are in Section 7.6, option 1.
