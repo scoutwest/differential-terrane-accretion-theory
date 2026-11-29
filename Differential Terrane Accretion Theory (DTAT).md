@@ -496,17 +496,17 @@ CKDT sections used: 3 (constraints), 14.2, 21, 22, 24.6, 27.5, 36.2, 37, 38 (DE-
 
 ## 17. Figure index
 
-Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03 and 05 use hand arithmetic; the rest quote v2. **All eight were drawn before the draft 2 pass** and use draft 1 wording ("collision", "150 days").
+Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03, 05 and the right panel of 07 use hand arithmetic; the rest quote v2. **Figures 03 and 07 were redrawn on 2026-11-29 for draft 2**; the other six were drawn before the draft 2 pass and use draft 1 wording ("collision", "150 days"). The draft 1 versions of 03 and 07 are kept in `images/dead_ends/` (redrawn with `python scripts/draw_images.py --dead-ends`).
 
 | # | File | Shows | Section |
 |---|------|-------|---------|
 | 01 | `images/01_core_idea` | Fragments before, during and after: collided ones rise, the rest stay submerged | 1, 6.3 |
 | 02 | `images/02_fragments_and_submergence` | 647 continental and 136 transitional provinces; 33.3% of the crust below sea level; correction to v1's "18%" | 4, 6.1 |
-| 03 | `images/03_closure_times` | Days to cross a fragment's own width at 0.30 m/s | **Dead End DE-2** |
+| 03 | `images/03_energy_budget` | Energy released by the sinking land against the energy accretion needs; full separation not covered | 7.5, 7.6 |
 | 04 | `images/04_fixed_keel_crust_slip` | Cross-section of the fixed-keel crust slip: before, during, after | 8 |
 | 05 | `images/05_slip_zone_heating` | Slip-zone temperature rise against distance, stress and zone thickness | 8.2 |
 | 06 | `images/06_registration_test` | The crust-over-keel registration problem and test T1 (subtitle gives the T1 result) | 8.3-8.5 |
-| 07 | `images/07_what_sliding_does_not_fix` | Left: H9 uncovered floor (1.08×10⁸ km², D12). Right: asthenosphere drag (at least 350 × B), **Dead End DE-1** | 8.3, DE-1 |
+| 07 | `images/07_what_accretion_leaves_open` | Left: H9 uncovered floor (1.08×10⁸ km²), only if separation is in the Flood (D12). Right: highest pre-slide Moho temperature allowed against slide distance, with the xenolith ranges | 8.2, 8.3, 8.6 |
 | 08 | `images/08_dtat_ckdt_interface_and_open_problems` | What each theory supplies, coloured by status, and the shared open problems (draft 1 status) | 12, 13 |
 
 ---
@@ -519,8 +519,8 @@ Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simple
 
 | ID | Dead end | Why | Resurrect if |
 |----|----------|-----|--------------|
-| DE-1 | Basal drag of the whole lithosphere through the asthenosphere (old 7.2; "fails H10 by 350 × B"; figure 07 right panel) | It moves the keels with the crust. The model holds the keels fixed and moves crust over them (P9, Section 8, CKDT's name). The verdict was a gate on a mechanism the model does not use | Keels are shown to have moved with the crust in the Flood (for example, if T1-type registration proves exact over thousands of km) |
-| DE-2 | Closure-time table (old 7.4), v1's 1.9 m/s speed, v1's size range and the faulty shapefile areas (old D9); figure 03 | The time to cross one's own diameter tests nothing: every row passes, and it says nothing about whether a fragment meets a partner. The size range used the faulty area field | A path model (T5) needs a per-fragment timing check |
+| DE-1 | Basal drag of the whole lithosphere through the asthenosphere (old 7.2; "fails H10 by 350 × B"; right panel of `images/dead_ends/07_what_sliding_does_not_fix`) | It moves the keels with the crust. The model holds the keels fixed and moves crust over them (P9, Section 8, CKDT's name). The verdict was a gate on a mechanism the model does not use | Keels are shown to have moved with the crust in the Flood (for example, if T1-type registration proves exact over thousands of km) |
+| DE-2 | Closure-time table (old 7.4), v1's 1.9 m/s speed, v1's size range and the faulty shapefile areas (old D9); `images/dead_ends/03_closure_times` | The time to cross one's own diameter tests nothing: every row passes, and it says nothing about whether a fragment meets a partner. The size range used the faulty area field | A path model (T5) needs a per-fragment timing check |
 | DE-3 | Collision uplift as 1-2% of convergence distance (old 9.1, old D7) | Borrowed from mainstream Himalaya-Tibet convergence totals, which rest on deep-time reconstructions (P1); thickening-to-uplift factor never derived | n/a: replaced by isostasy and area conservation (9.4) |
 | DE-4 | T2 heat caps from heat-flow Moho temperatures (old 8.6 table, old reading 5; `results/slip_stress_log.txt` part B) | Built on a steady-state geotherm, which CKDT retired (CKDT DE-6, P1) | CKDT adopts its option B (steady state as a created condition) |
 | DE-5 | v1's damped-oscillator uplift curve (ζ = 0.15) | Stylistic; v1's own search found real glacial-isostatic rebound to be monotonic | A physical relaxation model (rigid keel to Airy, 9.4) shows overshoot |

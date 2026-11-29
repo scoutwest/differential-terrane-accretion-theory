@@ -1,4 +1,6 @@
 """Draw the DTAT illustration set into ../images (PNG + SVG, numbered 01-08).
+Figures 03 and 07 were redrawn in draft 2; the draft 1 versions are Dead Ends
+(DTAT Section 18) and are redrawn into ../images/dead_ends with --dead-ends.
 
 Numbers come from 'Differential Terrane Accretion Theory (DTAT).md' (sections cited per figure).
 Schematic panels are NOT to scale. Run from the repo root: python scripts/draw_images.py
@@ -16,9 +18,11 @@ LAND, SEA, KEEL, CRUST, SLIP, MANTLE, INK = "#c9a66b", "#5b8fb9", "#6f5a86", "#b
 GOOD, BAD, WARN = "#3b7d4f", "#b03a2e", "#c8902c"
 
 
-def save(fig, name):
+def save(fig, name, sub=None):
+    out = os.path.join(OUT, sub) if sub else OUT
+    os.makedirs(out, exist_ok=True)
     for ext in ("png", "svg"):
-        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), dpi=130, bbox_inches="tight", facecolor="white")
+        fig.savefig(os.path.join(out, f"{name}.{ext}"), dpi=130, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
 
@@ -104,7 +108,7 @@ def fig02():
 
 
 # ---------------------------------------------------------------- 03
-def fig03():
+def fig03_dead_end():  # Dead End DE-2 (draft 1 figure 03)
     fig, ax = plt.subplots(figsize=(12, 6))
     title(fig, "03  Fragments can cross their own width in days at the mean breakup speed",
           "Closure time = √area ÷ 0.30 m/s (25.9 km/day); hand arithmetic from v2 speed and v1 size range. Section 7.4.")
@@ -127,7 +131,7 @@ def fig03():
     ax.spines[["top", "right"]].set_visible(False)
     ax.text(0.78, 0.5, "Says nothing about whether a path\nleads to a collision partner (open, D5).",
             transform=ax.transAxes, ha="right", fontsize=10, color="#555555")
-    save(fig, "03_closure_times")
+    save(fig, "03_closure_times", sub="dead_ends")
 
 
 # ---------------------------------------------------------------- 04
@@ -236,7 +240,7 @@ def fig06():
 
 
 # ---------------------------------------------------------------- 07
-def fig07():
+def fig07_dead_end():  # Dead End DE-1 (draft 1 figure 07)
     fig, (a, b) = plt.subplots(1, 2, figsize=(14, 6), gridspec_kw={"width_ratios": [1, 1.2]})
     title(fig, "07  What sliding does not fix: the floor left behind (H9) and the force needed (H10)",
           "v2 Phase 6 (clean-room). Sections 7.2 and 8.3.")
@@ -271,7 +275,88 @@ def fig07():
     b.spines[["top", "right"]].set_visible(False)
     fig.text(0.62, -0.03, "B = 1.4×10$^{26}$ J. A thin Moho slip layer, not the asthenosphere,\nis the untested alternative (Section 8).",
              ha="center", fontsize=10, color="#444")
-    save(fig, "07_what_sliding_does_not_fix")
+    save(fig, "07_what_sliding_does_not_fix", sub="dead_ends")
+
+
+# ---------------------------------------------------------------- 03 (draft 2)
+def fig03():
+    fig, ax = plt.subplots(figsize=(13, 6.8))
+    title(fig, "03  The sinking land releases about as much energy as rebuilding it needs",
+          "Energy budget of the second half (hand arithmetic, Sections 7.5-7.6). Bars show ranges; units 10$^{25}$ J. B = 14 × 10$^{25}$ J.")
+    fig.subplots_adjust(top=0.82, left=0.30)
+    rows = [  # label, low, high, colour
+        ("Released: CKDT drop of 0.5-0.8 km\nover Pangea (net of water)", 6.4, 10.2, GOOD),
+        ("Extra: submerged margins sink\n0.5-1 km further (7.6, option 2)", 0.8, 1.5, "#7fb08c"),
+        ("Candidate: ocean floor sinks a few\nhundred m in the second half (option 3)", 2.0, 3.0, "#a9cdb3"),
+        ("Needed: slip of 300 km\nat 0.2-1 MPa", 1.0, 5.1, WARN),
+        ("Needed: cratons re-emerge 0.5-0.8 km\n(rigid keel to Airy)", 1.2, 3.0, WARN),
+        ("Needed: a Tibet-sized plateau", 1.8, 1.8, WARN),
+        ("Needed in total for accretion", 4.0, 10.0, "#b0701c"),
+        ("Not covered: full separation,\n3,841 km at 0.2-1 MPa (D12)", 13.0, 65.0, BAD),
+    ]
+    for i, (lab, lo, hi, c) in enumerate(rows):
+        w = max(hi - lo, 0.25)
+        ax.barh(i, w, left=lo if hi > lo else lo - 0.125, color=c, ec=INK, height=0.6)
+        txt = f"{lo:g}-{hi:g}" if hi > lo else f"{lo:g}"
+        ax.text(min(hi, 66) + 0.8, i, txt, va="center", fontsize=10.5)
+    ax.set_yticks(range(len(rows)))
+    ax.set_yticklabels([r[0] for r in rows], fontsize=10)
+    ax.set_ylim(len(rows) - 0.4, -0.6)
+    ax.axhline(2.5, color="#999", lw=0.8, ls=":")
+    ax.axhline(6.5, color="#999", lw=0.8, ls=":")
+    ax.set_xlim(0, 72)
+    ax.set_xlabel("Energy (10$^{25}$ J)")
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.text(0.98, 0.42, "Assumes nearly all the released energy\nbecomes motion; below about 50%\nthe upper end fails (7.5).",
+            transform=ax.transAxes, ha="right", fontsize=10, color="#555555")
+    save(fig, "03_energy_budget")
+
+
+# ---------------------------------------------------------------- 07 (draft 2)
+def fig07():
+    fig, (a, b) = plt.subplots(1, 2, figsize=(14, 6.2), gridspec_kw={"width_ratios": [1, 1.2]})
+    title(fig, "07  What accretion leaves open: new floor (if separation) and slip-zone heat",
+          "Left: v2 Phase 6 (clean-room), Sections 8.3 and D12. Right: hand arithmetic, Sections 8.2 and 8.6.")
+    fig.subplots_adjust(top=0.82, wspace=0.45)
+    labels = ["Need: ocean floor on\ncontinent-bearing plates", "C1: uncovered if carried\nfloor goes back to Pangea",
+              "Transitional provinces\n(stranded continent)"]
+    vals = [1.64, 1.08, 0.38]
+    a.barh(labels, vals, color=["#9aa7b3", BAD, SEA], ec=INK)
+    for i, v in enumerate(vals):
+        a.text(v + 0.03, i, f"{v:.2f}×10$^8$ km$^2$", va="center", fontsize=11)
+    a.set_xlim(0, 2.5)
+    a.set_ylim(3.6, -0.5)
+    a.set_xlabel("Area (10$^8$ km$^2$)")
+    a.spines[["top", "right"]].set_visible(False)
+    a.set_title("H9, only if separation is in the Flood (D12):\n66% of the need is uncovered (302 × the H1 limit)", fontsize=11)
+    a.text(1.25, 2.75, "Accretion (convergence) makes no new floor.\nExhumed mantle (C2) covers 21-85% at assumed\nwidths of 100-400 km.",
+           fontsize=9.5, color="#444", ha="center", va="top")
+
+    rc = 2.7e6
+    d = [x * 10.0 for x in range(0, 101)]  # km
+    cases = [(0.2e6, 1e3, "τ 0.2 MPa, zone 1 km", GOOD), (1e6, 3e3, "τ 1 MPa, zone 3 km", WARN),
+             (1e6, 1e3, "τ 1 MPa, zone 1 km", BAD)]
+    b.axhspan(500, 600, color="#e8d9b5", zorder=0)
+    b.text(990, 592, "Tanzania xenoliths: 500-600 °C", ha="right", va="top", fontsize=9.5, color="#6b5a2e")
+    b.axhspan(0, 400, color="#dfe7ef", zorder=0)
+    b.text(990, 40, "Siberia xenoliths: below 400 °C", ha="right", va="bottom", fontsize=9.5, color="#3b5470")
+    for tau, h, lab, c in cases:
+        b.plot(d, [595 - tau * x * 1e3 / (rc * h) for x in d], color=c, lw=2.4, label=lab)
+    b.axhline(595, color=INK, lw=1, ls="--")
+    b.text(10, 600, "antigorite limit 595 °C", fontsize=9.5, va="bottom")
+    b.axvspan(0, 300, color="#cfe6d5", alpha=0.3, zorder=0)
+    b.text(150, 20, "accretion slides\n(tens to a few hundred km)", ha="center", fontsize=9.5, color=GOOD)
+    b.set_xlim(0, 1000)
+    b.set_ylim(0, 680)
+    b.set_xlabel("Slide distance (km)")
+    b.set_ylabel("Highest pre-slide Moho temperature allowed (°C)")
+    b.set_title("Slip-zone heat as a requirement (T2): the Moho must start\nbelow 595 °C minus the heating τ·d/(ρc·h)", fontsize=11)
+    b.legend(loc="lower left", bbox_to_anchor=(0.0, 0.12), fontsize=9.5, frameon=False)
+    b.spines[["top", "right"]].set_visible(False)
+    fig.text(0.62, -0.04, "No latent heat (dehydration would relax the limit). Xenolith temperatures are post-Flood or time-of-eruption values (P10),\n"
+             "so they show the range, not the pre-slide state. The fluid support the slip layer also needs is in Section 8.6.",
+             ha="center", fontsize=9.5, color="#444")
+    save(fig, "07_what_accretion_leaves_open")
 
 
 # ---------------------------------------------------------------- 08
@@ -310,6 +395,10 @@ def fig08():
     save(fig, "08_dtat_ckdt_interface_and_open_problems")
 
 
-for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08):
+import sys
+figs = [fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08]
+if "--dead-ends" in sys.argv:  # redraw the draft 1 figures kept under images/dead_ends (DTAT Section 18)
+    figs = [fig03_dead_end, fig07_dead_end]
+for f in figs:
     f()
 print("done")
