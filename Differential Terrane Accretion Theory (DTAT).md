@@ -1,25 +1,32 @@
-# Differential Terrane Accretion Theory (DTAT): fragments, motion, collision and recession in a young-earth Flood model
+# Differential Terrane Accretion Theory (DTAT): rebuilding the land in the second half of a young-earth Flood model
 
-**Status:** Draft 1, written 2026-11-25. This is a reorganisation, not new modelling. It merges the DTAT idea from `Noah's Pangea v1` (`Theories.md`; `Model.md` Sections 13.7-13.11) with the clean-room results in `Noah's Pangea v2` (`Model.md` Phases 2, 3, 5 and 6), and adds one new hypothesis from discussion (the fixed-keel crust slip, Section 8). Every carried item is marked **carried**, **recomputed**, **flagged** or **not carried** (Section 11). The v2 numbers are quoted from its logs, the v1 numbers from its text, and the few other new numbers are arithmetic done by hand in this draft (marked "hand arithmetic"). Two DTAT scripts exist: `scripts/draw_images.py` (the figures) and `scripts/registration_test.py` (test T1, added 2026-11-25, result in Section 8.5).
-**Companion theory:** Cascading Keel Decoupling Theory (CKDT), `..\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md`. CKDT supplies the cause of submergence, the water and the heat constraints. DTAT supplies the sideways motion, the fragments, the collisions and the recession. The interface is in Section 12.
+**Status:** Draft 2 (2026-11-29, streamlining pass). The goal is restated around one idea: **DTAT is the second half of the Flood. CKDT sinks the land, cratons included, by collapsing the Moho layer while the deep keels stay in place. DTAT rebuilds the landmasses and mountains from those submerged cratons by accretion. Crust slips at the Moho over the fixed keels, converges, thickens against and around the cratons, and rises. The waters "subsiding" (Genesis 8) is that accretion: land re-emerges where it is rebuilt.** Material that did not serve the goal, rested on inputs the premises forbid, or set a pass/fail gate that was wrong has been moved to **Section 18 (Dead Ends)**. Each entry keeps its original text, the reason it was moved and what would bring it back. Main effects: (1) basal drag of the whole lithosphere through the asthenosphere (old 7.2, "fails by 350 × B") is retired, because the model moves crust over keels that stay in place; (2) the closure-time table (old 7.4) is retired, because it tests nothing; (3) the borrowed 1-2% convergence-to-uplift ratio (P1) is replaced by isostasy (Section 9.4); (4) the T2 heat caps built on steady-state Moho temperatures are replaced by a stated requirement, following CKDT's Dead End DE-6; (5) DTAT's clock is now the second half of the Flood (Day 150-371, mountain tops by Day 224), not the 150 days of prevailing waters; (6) the 3,841 km Pangea breakup is kept as an open problem (D12) and is no longer a gate on accretion. **Legitimate problems are kept:** new ocean floor (H9), the slip layer's fluid support (T2), registration of crust over keels (T1), lasting uplift, the 33.3% of crust left submerged, the water budget, and the energy for motion (H10, now set at the distances accretion needs). Sections 8.5 and 8.6 are the dated record of tests T1 and T2. Where a verdict there was changed by this pass, the change is marked.
+**Companion theory:** Cascading Keel Decoupling Theory (CKDT), `..\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md`. CKDT supplies the first half (submergence by collapse of the Moho layer, the water and the heat constraints). DTAT supplies the second half (accretion, collision, uplift and re-emergence). The interface is in Section 12.
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
 ---
 
-## 1. Purpose and scope
+## 1. Purpose and goal
 
-**Purpose.** Show one physically possible way that, after a flood caused by submergence (CKDT), today's land, mountains and permanently submerged crust could result from many crustal fragments moving at different speeds, colliding or missing each other, without the runaway-subduction heat of Baumgardner's CPT.
+**Purpose.** Show one physically possible way that, after CKDT has submerged the land, today's continents, mountains and permanently submerged crust could be rebuilt within the second half of the Flood, without the runaway-subduction heat of Baumgardner's CPT.
 
-**Core idea (v1 `Theories.md`, kept).** Pangea did not break into a few tidy plates. It broke into hundreds of fragments (terranes and provinces) that moved at different speeds. Fragments that collided while moving fast were pushed up out of the water, as India was pushed into Asia. Fragments that never collided stayed low or submerged, as Zealandia is (about 94% submerged today). The mapped seams between terranes (sutures) are the scars of those collisions.
+**Goal.** Demonstrate how the landmasses and mountains are **rebuilt from the submerged cratons by accretion**. Crust fragments (terranes and provinces) slip at the Moho over keels that do not move (Section 8). They collide with and pile up against the cratons and against each other, thicken, and rise above sea level. Fragments that are not accreted stay submerged, as Zealandia is (about 94% submerged today). The mapped seams between terranes (sutures) are the scars of the accretion. In this model the recession of the waters **is** landmass accretion. Sea level does not have to fall; the land comes up where it is rebuilt (Section 6.3).
+
+**The three things the second half must do (Section 6.4 gives the full list):**
+| Task | What has to happen | Status |
+|------|--------------------|--------|
+| **Re-emerge the cratons** | Craton interiors return above sea level from CKDT's drop of about 0.5-0.8 km | Open (D13) |
+| **Build the belts and the peaks** | Converging crust thickens into mountain belts; the ten highest peaks (8,091-8,849 m) are visible by about Day 224 | Isostasy gives the thickening needed (9.4); paths not tested (D5) |
+| **Leave the rest submerged** | About a third of continental and transitional crust stays under water (33.3% today) | Open (D6) |
 
 **What DTAT is for.**
-- Fragmentation of the pre-Flood land into provinces and how it moves (kinematics, Sections 6-8).
-- Collisions, collision uplift and the ten highest peaks (Section 9).
-- Recession as selective, permanent re-emergence (Section 10).
-- The slip layer and energy that let crust move (H10) and the origin of the ocean floor left behind (H9) (Sections 7-8).
+- Accretion: fragments, how they move over the fixed keels and where they converge (Sections 4-8).
+- Collisions, thickening, uplift and the ten highest peaks (Section 9).
+- Re-emergence of the land and the share left submerged (Sections 6 and 10).
+- The slip layer and the energy for motion (H10), and the ocean floor (H9) if separation of the continents falls in the Flood (Sections 7-8, D12).
 
 **What DTAT is not for.**
-- It is not the cause of the flood. Submergence is CKDT's (collapse of a layer at the crust base, released water). DTAT's v1 text assumed a keel-loss submergence that CKDT has struck (P9). DTAT now starts from "the land is already submerged, by whatever CKDT supplies."
+- It is not the cause of the flood. Submergence is CKDT's (collapse of the Moho layer, keels untouched, released water). DTAT starts from "the land is already submerged, by whatever CKDT supplies."
 - It does not supply the water or the heat budget. Those are CKDT's (Section 3).
 - It does not cover the post-Flood ice age. That is a separate planned study (CKDT Section 27.5).
 
@@ -31,16 +38,17 @@ DTAT inherits CKDT's premises unchanged. They are restated here so the file can 
 
 | ID | Premise or rule |
 |----|-----------------|
-| P1 | Earth is about 6,000 years old. No radiometric or other deep-time ages are used as inputs, evidence or checks. A number is acceptable only if it is a rate or property from lab or field physics, not an age. **This rules out plate reconstructions built on ages (see Section 11, "not carried").** |
-| P2 | Flood at Ussher's AM 1656, about 4,370 years ago. 371 days in total, 150 days of prevailing waters (v1 used a 74-day recession window, Day 150-224). |
+| P1 | Earth is about 6,000 years old. No radiometric or other deep-time ages are used as inputs, evidence or checks. A number is acceptable only if it is a rate or property from lab or field physics, not an age. A steady-state geotherm is not allowed either (CKDT Section 36.2). **This rules out plate reconstructions built on ages (Section 18, DE-6).** |
+| P2 | Flood at Ussher's AM 1656, about 4,370 years ago. 371 days in total, 150 days of prevailing waters. **DTAT's window is the second half:** the waters abate from Day 150; the mountain tops are seen on about Day 224 (10th month, 1st day; the 74-day window v1 used); the land is dry by Day 371. |
 | P3 | No "God just did it" steps. Every step needs a physical mechanism and a real-world analogue. |
 | P4 | All science must match known data. |
 | P5 | Pre-Flood Pangea is low (mountains under 610 m). |
-| P6 | Target end state: seven continents, today's ten highest peaks (8,091-8,849 m), isostatic uplift with overshoot and rebound, and a post-Flood ice age (P8). |
+| P6 | Target end state: seven continents, today's ten highest peaks (8,091-8,849 m), isostatic uplift with overshoot and rebound, and a post-Flood ice age (P8). DTAT delivers these. |
 | P7 | CPT runaway subduction is rejected. |
 | P8 | Leave room for a post-Flood ice age. |
 | P9 | **Keel preservation (from CKDT).** No mechanism may conflict with the deep keels (150-250 km) that cratons have today. For DTAT this means: after any motion, each craton must sit over a keel. It does not have to be the keel it started on (Section 8). |
-| R1 | Obstacles and failures are written down with their status (Section 14). |
+| P10 | **Today is the state after the Flood (from CKDT).** Present-day crust, heat flow and xenolith temperatures describe the result, not the crust before it. |
+| R1 | Obstacles and failures are written down with their status (Section 14). Removed material goes to Section 18 with the reason, never silently. |
 | R2 | Use they/them for anyone whose pronouns are not stated. |
 | R3 (DTAT) | Where a v1 and a v2 number disagree, v2 (clean-room) is used unless this file says otherwise. |
 | R4 (DTAT) | Illustration is not prediction. A step that animates a known present-day outcome (for example, which provinces are submerged today) must be labelled as such (v1 Section 13.8.5, kept). |
@@ -55,8 +63,8 @@ Not re-derived here. Numbers are from CKDT Section 3 and v2 Phase 1.
 - **H2 (rate).** Heat into the ocean ≲ 4.4×10¹⁸ W averaged.
 - **H3 (location).** Heat released deeper than about 10 km does not count against H1 and H2. (Conduction time through 10 km is about 3×10⁶ years.)
 - **H4 (no fresh seafloor shortcut).** Today's ocean floor was not freshly made in the Flood.
-- **H9 (new floor).** Say how the 1.64×10⁸ km² of ocean floor on continent-bearing plates arose within H1-H3.
-- **H10 (motion).** Name the energy and the weak layer that move blocks about 3,800 km in 150 days, with dissipation staying deep and below melting.
+- **H9 (new floor).** If the continents separate during the Flood, say how the 1.64×10⁸ km² of ocean floor on continent-bearing plates arose within H1-H3 (accepted from CKDT DE-14; D2, D12).
+- **H10 (motion).** Name the energy and the weak layer that move crust the distances accretion needs, with dissipation staying deep and below melting and dehydration limits (accepted from CKDT DE-14). The older form, "move blocks about 3,800 km in 150 days", belongs to the separation problem (D12).
 - **H11 (keel preservation, from P9).** After the Flood each craton has a keel of 150-250 km. A mechanism must state what it leaves.
 - **Budget B** = 1.4×10²⁶ J (ocean limited to 40 °C bulk). B and the 40 °C cap are unverified (CKDT O9).
 
@@ -68,11 +76,11 @@ All from v2 (clean-room), which re-downloaded the data from the publisher. v1 us
 
 **Source.** Hasterok, Halpin, Hand, Collins, Kreemer, Gard & Glorie (2022), *Earth-Science Reviews*, "New maps of global geologic provinces and tectonic plates"; the authors' repository `github.com/dhasterok/global_tectonics` (GPL-3.0). It has 914 provinces. Filtered to continental and transitional crust: **647 continental provinces and 136 transitional provinces**, 2.105×10⁸ km² together (41.3% of the Earth).
 - v2 holds the unmodified download in `Noah's Pangea v2\data\hasterok_2022\` (with `PROVENANCE.md`). This file does not copy it. Use it by path.
-- **Area correction (v2 obstacle 5).** The shapefile `area` field is wrong for four provinces (Lhasa Terrane and Gangdese Arc share a value; Karakoram and Ladakh differ by 25-35% from their geometry). v2 recomputed all areas from the polygon geometry. v1 used the shapefile field, so v1's size range (669 to 1,840,575 km²) has not been re-checked against the corrected areas. **Flagged.**
-- **Size spread.** Three-plus orders of magnitude (v1), from about 700 km² to about 1.8×10⁶ km².
+- **Area correction (v2 obstacle 5).** The shapefile `area` field is wrong for four provinces. v2 recomputed all areas from the polygon geometry, and those are the areas used. (v1's size range, which used the faulty field, is in DE-2.)
+- **Size spread.** Three-plus orders of magnitude, from about 700 km² to about 1.8×10⁶ km².
 - **Fragment boundaries.** Province polygons exist in the dataset; v1's simplified copy (`province_polygons.json`) is not carried.
 
-**Craton polygons.** 114 cratons cover 4.08×10⁷ km² (8% of the Earth, 24% of continental-province area) (v2 5.5).
+**Craton polygons.** 114 cratons cover 4.08×10⁷ km² (8% of the Earth, 24% of continental-province area) (v2 5.5). In the accretion picture these are the cores that stay over their keels and that the rest of the land is rebuilt around.
 
 ---
 
@@ -91,11 +99,11 @@ All from v2 (clean-room), which re-downloaded the data from the publisher. v1 us
 
 **The 16 continental misfits** (9 in eastern Africa and Madagascar, 5 in India, Buller Terrane, Zagros Foreland Basin) are the natural first candidates for independent motion (Section 7.3).
 
-**Limits (v2 3.5).** The fit is one good packing among many (the best four local minima differed by under 1% in cost). It tests overlap only, not gaps. It has no paleomagnetic or kinematic check, which would need ages (rejected, P1). The conjugate pairs come from mainstream reconstructions, so they carry mainstream geometric inference even though no ages are used. **The fitted Pangea is a best packing, not proof of the pre-Flood arrangement.**
+**Limits (v2 3.5).** The fit is one good packing among many (the best four local minima differed by under 1% in cost). It tests overlap only, not gaps. It has no paleomagnetic or kinematic check, which would need ages (rejected, P1). The conjugate pairs come from mainstream reconstructions, so they carry mainstream geometric inference even though no ages are used. **The fitted Pangea is a best packing, not proof of the pre-Flood arrangement.** Its use in DTAT is to size the separation problem (D12) and to say which provinces touched before.
 
 ---
 
-## 6. What is submerged today, and the recession claim (v2 Phase 5; corrects v1)
+## 6. What is submerged today, and recession as accretion (v2 Phase 5; corrects v1)
 
 ### 6.1 Submerged crust today (ETOPO 2022 bedrock, 0.25° sampling)
 | Crust type | Area | Below sea level | Below −200 m | Below −1,000 m |
@@ -106,22 +114,33 @@ All from v2 (clean-room), which re-downloaded the data from the publisher. v1 us
 
 226 provinces (95 continental, 131 transitional) have more than half their area below sea level, 6.6×10⁷ km² in all.
 
-**Correction to v1.** v1 states that "about 18% of continental plus transitional crust today is permanently submerged." That 18% is the **share of area that is classed transitional** (3.8×10⁷ of 2.1×10⁸ km²), not the share below sea level. The share below sea level is **33.3%** (v2). It includes continental shelves and flooded interiors. Any recession mechanism has to leave about a third of the crust under water, which is more than v1 assumed.
+**Correction to v1.** v1 states that "about 18% of continental plus transitional crust today is permanently submerged." That 18% is the **share of area that is classed transitional** (3.8×10⁷ of 2.1×10⁸ km²), not the share below sea level. The share below sea level is **33.3%** (v2). It includes continental shelves and flooded interiors. Accretion has to leave about a third of the crust under water.
 
 ### 6.2 Named submerged fragments (v2 5.2-5.3, carried)
 - **Zealandia** (Mortimer et al. 2017, GSA Today): 4.9×10⁶ km², about 94% submerged, a thinned and stretched continent straddling the Pacific-Australian plate boundary. In the dataset: 26 provinces, 6.27×10⁶ km² (it includes back-arc basins and ridges), 95.1% below sea level. The North/South split in v2 is v2's own (by plate polygon), not the literature's (North 4.63×10⁶ km², 96.1% submerged; South 1.64×10⁶ km², 92.4%).
 - Others (area, share below sea level): Kerguelen Plateau south part 2.0×10⁵ km² (100%); Exmouth Plateau 5.2×10⁵ (100%); Sunda Shelf 7.3×10⁵ (99%); Alpha Mendeleev Ridge 1.1×10⁶ (100%); Lord Howe Rise 8.6×10⁵ (mean −1,803 m); Campbell Plateau 5.4×10⁵ (−881 m); Mauritius, Seychelles and Chagos remnants (95-98%); Blake Plateau and Bahama Platform (95-100%); Iberian Rifted Margin (96%); and others in v2 5.3.
-- **Stretching** is a note in CKDT (Section 4.5), not part of the flood. The transitional provinces' mean elevation of −1,360 m and 92.6% submergence is read there as stretched crust (β about 1.5). DTAT uses this only as a description of what the submerged fragments are, not as a flood source.
+- **Stretching** is a note in CKDT (DE-2 there), not part of the flood. The transitional provinces' mean elevation of −1,360 m and 92.6% submergence is read as stretched crust (β about 1.5). DTAT uses this as a description of what the unaccreted fragments are.
 
-### 6.3 Recession (the DTAT reframe, kept)
-"Recession" does not need global sea level to fall. If most submerged crust stays submerged and only collided fragments rise, land re-emerges locally. This replaces a global recession mechanism by selective re-emergence, with Zealandia and the 33.3% below sea level today as the precedent. **Open (Section 13):** whether the uncollided share and the 33.3% line up, and the water budget that decides which crust is above water (CKDT H6).
+### 6.3 Recession is accretion (the goal)
+"Recession" does not need global sea level to fall. CKDT has lowered the land; DTAT raises it again only where crust is accreted and thickened. Land re-emerges locally, and crust that is not accreted stays submerged, with Zealandia and the 33.3% below sea level today as the precedent. This replaces a global recession mechanism by selective re-emergence through accretion. The Genesis order fits the picture: the waters prevail while the land is down (CKDT, Day 0-150), the mountain tops appear first (the belts, where thickening is greatest, about Day 224), and the land is dry last (Day 371). **Open:** whether the unaccreted share and the 33.3% line up (D6), how the craton interiors come back up (D13), and the water budget that decides which crust is above water (CKDT H6).
+
+### 6.4 What the second half must do (requirements)
+| # | Requirement | Check available now | Status |
+|---|-------------|---------------------|--------|
+| A1 | Craton interiors re-emerge from CKDT's drop (about 0.5 km at the highest ground, 0.8 km uniform; CKDT 37.3) and end at today's elevations | today's craton elevations (P4) | **Not shown** (D13); thickening needed is 0.5-0.8 km on a rigid keel, 3.3-5.3 km under full isostasy (9.4) |
+| A2 | Mountain belts and the ten highest peaks (8,091-8,849 m) built from relief under 610 m, tops visible by about Day 224 | peaks and belts today; 83,400 km of collision-zone boundaries (9.3) | **Thickening needed is known** (about 33 km for a 5 km plateau, 9.4); paths not tested (D5) |
+| A3 | About a third of the crust left below sea level (33.3%) | ETOPO 2022 (6.1) | **Not tested** (D6) |
+| A4 | Each craton ends over a keel (P9) | T1 (8.5): 67-70% of craton area on thick lithosphere | **Consistent** if cratons moved no more than a few hundred km |
+| A5 | Slip-zone heat stays under the dehydration and melting limits | T2 (8.6): needs near-lithostatic fluid; Moho temperature requirement (8.6) | **Not shown** (D1) |
+| A6 | Uplift is lasting, not a transient bump | Airy isostasy matches Tibet today (9.4) | **Partly shown**: lasting if the thickened crust stays (D4) |
+| A7 | If the continents separate in the Flood: new ocean floor within H1-H3 | v2 6.2 | **Not solved** (D2, D12) |
 
 ---
 
 ## 7. Kinematics: how far, how fast, with what energy (v2 Phase 6)
 
 ### 7.1 How far and how fast
-Rotating each block back from today to the fitted Pangea gives the path. Motions are relative to Africa (no absolute frame exists in this model).
+Rotating each block back from today to the fitted Pangea gives the path. Motions are relative to Africa (no absolute frame exists in this model). **These are the distances of full separation (D12), not of accretion.** Accretion needs the much shorter distances over which fragments converge on cratons and belts (7.3, 8.5).
 
 | Block | Mean travel (km) | Mean speed in 150 days (m/s) |
 |-------|------------------|------------------------------|
@@ -134,73 +153,58 @@ Rotating each block back from today to the fitted Pangea gives the path. Motions
 | North America | 4,094 | 0.32 |
 | Arabia | 147 | 0.01 |
 
-Area-weighted mean **3,841 km, 0.30 m/s in 150 days** (371 days: 0.12 m/s; spread over the 4,370 years since the Flood it needs 17,600 times the present rate, with the present rate assumed at 5 cm/yr). Speed itself is not a physical limit; the cost is dissipation.
+Area-weighted mean **3,841 km, 0.30 m/s in 150 days** (v2). Over DTAT's window (hand arithmetic): 0.20 m/s for Day 150-371, 0.60 m/s if it has to be done by Day 224. Speed itself is not a physical limit; the slip-zone heat depends on distance and stress, not speed (8.2).
 
-### 7.2 Basal drag in the asthenosphere fails (H10, v2 6.1)
-If the layer that shears is the asthenosphere (uniform shear over 100 or 200 km at 0.30 m/s, moving area 3.4×10¹⁴ m² including carried floor, olivine flow laws from Hirth and Kohlstedt):
-
-| Layer | Stress needed | Energy in 150 d | × budget B | Heating of the sheared layer |
-|-------|---------------|-----------------|-----------|-------------------------------|
-| Wet, 1,650 K | 37-46 MPa | 4.9-6.0×10²⁸ J | 350-430 | 180-440 K |
-| Wet, 1,500 K | 113-138 MPa | 1.5-1.8×10²⁹ J | 1,060-1,300 | 550-1,340 K |
-| Dry | 222-951 MPa | 2.9×10²⁹-1.3×10³⁰ J | 2,100-8,900 | 1,100-9,200 K |
-
-**A 150-day breakup of the whole Pangea layout by basal drag is not supported.** The dissipation is deep (H3 passes in location) but at least 350 times B, and it heats the layer by 180 K or more, which probably melts it (solidus not checked). Slab pull over a 4,000 km plate gives only about 8 MPa (from memory). No energy source named so far reaches 5×10²⁸ J (keel drips 0.9-8×10²⁶ J; runaway subduction, rejected, 1×10²⁸ J). This is the origin of H10.
-
-v2 left three ways forward open (v2 "Questions before Phase 7"): (a) a thin weak lubricating layer that cuts the drag; (b) a shorter distance, with part of the opening done before the Flood; (c) carry H10 as an open problem. **Section 8 is route (a).**
+### 7.2 Basal drag in the asthenosphere (moved to Section 18, DE-1)
+Shearing the whole lithosphere, keels included, through the asthenosphere conflicts with the model's fixed keels (P9, Section 8; CKDT's name). The table and the "350 × B" verdict are in DE-1.
 
 ### 7.3 The 16 misfit provinces as independent fragments (v2 6.3, carried)
-Each of the 16 gets its own extra rotation (up to 35°) on top of its block's, chosen to remove overlap while touching other crust. All 16 reach under 10% overlap; median extra motion **931 km**, maximum 2,284 km (Antananarivo Block). At 150 days that is a median 0.07 m/s, up to 0.18 m/s. **Only 9 of 16 end within 100 km of their own block**; 7 end 110-255 km away and would have to drift on their own. Caution (v2): touching other crust is easy to satisfy, so a fit shows space exists, not that it is the true place. Fragments were moved one at a time with a random search (seed 1656), and the path is not checked.
+Each of the 16 gets its own extra rotation (up to 35°) on top of its block's, chosen to remove overlap while touching other crust. All 16 reach under 10% overlap; median extra motion **931 km**, maximum 2,284 km (Antananarivo Block). **Only 9 of 16 end within 100 km of their own block**; 7 end 110-255 km away and would have to drift on their own. Caution (v2): touching other crust is easy to satisfy, so a fit shows space exists, not that it is the true place. Fragments were moved one at a time with a random search (seed 1656), and the path is not checked.
 
-### 7.4 Closure times, recomputed at 0.30 m/s (hand arithmetic)
-v1's table (closure of 0.16-8.2 days for all 647 provinces) used a peak speed of 1.9 m/s from v1's old plate-speed curve, whose derivation I have not re-checked. **That speed is not carried.** At the v2 mean of 0.30 m/s (25.9 km/day), closure time is the fragment's diameter (√area) divided by speed:
-
-| Fragment | Area (km²) | Diameter (km) | Closure time at 0.30 m/s |
-|----------|-----------|---------------|---------------------------|
-| Smallest province (v1 figure) | 669 | 26 | 1.0 day |
-| Average of 1,000 fragments | 148,000 | 385 | 14.8 days |
-| Average of 500 | 296,000 | 544 | 21 days |
-| Average of 100 | 1,480,000 | 1,217 | 47 days |
-| Largest province (v1 figure) | 1,840,575 | 1,357 | 52 days |
-
-All are inside the 74-day window of v1 and inside the 150 days of prevailing waters. "Closure" here is only the time to cross one's own diameter. It says nothing about whether a fragment's path leads to a partner. That is still open.
+### 7.4 Closure times (moved to Section 18, DE-2)
+The time for a fragment to cross its own diameter says nothing about whether it meets a partner. Moved with v1's 1.9 m/s speed and v1's size range.
 
 ---
 
-## 8. New hypothesis: the crust slips over fixed keels (from discussion, 2026-11-25)
+## 8. The mechanism: the crust slips over fixed keels (from discussion, 2026-11-25)
 
-**Not in v1 or v2.** Idea from the user: the layer below the Moho and above the deep mantle (the keel layer) stayed undisturbed and acted as the plate on which the crust slipped, shearing off at the Moho. West Africa then "traded one keel for another": the crust moved, the keel did not. DTAT's fragments are then crust fragments, "subsurface bumper cars", sliding on a Moho-level detachment.
+**Not in v1 or v2.** Idea from the user: the layer below the Moho and above the deep mantle (the keel layer) stayed undisturbed and acted as the plate on which the crust slipped, shearing off at the Moho. West Africa then "traded one keel for another": the crust moved, the keel did not. DTAT's fragments are crust fragments, "subsurface bumper cars", sliding on a Moho-level detachment, and accretion is where they pile up. This is the same decoupling that gives CKDT its name.
 
-### 8.1 What it would fix
+### 8.1 What it does for the goal
 - **P9/H11 is satisfied.** After the slip every craton sits on a keel. It need not be the keel it started on.
-- **H10's deep-dissipation branch (Section 7.2) is avoided.** Nothing moves below the Moho, so dissipation is in one thin zone at about 35 km, insulated by the crust above (conduction through 10 km takes 3×10⁶ years). The mass that moves is crust only.
-- **Convergence may not need subduction.** Where moving crust meets other crust it can thicken or overthrust, which is DTAT's collision-uplift picture. This could build the Himalaya-Karakoram without CPT's heat. Untested.
+- **Dissipation stays in one thin, deep zone.** Nothing moves below the Moho, so dissipation is in one thin zone at about 35 km, insulated by the crust above (conduction through 10 km takes 3×10⁶ years). The mass that moves is crust only.
+- **Convergence builds land without subduction.** Where moving crust meets other crust it thickens or overthrusts, which is DTAT's accretion picture. This could build the Himalaya-Karakoram without CPT's heat (thickening needed: 9.4).
 - **A candidate slip layer.** The serpentinite layer of CKDT Section 21 is a wet, low-friction candidate (CKDT 27.1 notes hydrous minerals are the only workable water store). **Open:** whether that layer is on the moving side (the lowest crust) or the fixed side (the uppermost keel mantle). It changes where the collapse happens.
 
 ### 8.2 The slip-zone heat, by hand arithmetic
-The heat in the slip zone depends on the shear stress and the distance, not on speed. Temperature rise of a zone of thickness h: ΔT = τ·d / (ρ·c·h), with ρc = 2.7×10⁶ J/m³/K, no latent heat, no dehydration, no conduction out. (CKDT Section 25 shows the Moho is already at 400-600 °C under cratons, and the serpentinite limit is about 570-620 °C, so a rise of a few hundred K can trigger dehydration.)
+The heat in the slip zone depends on the shear stress and the distance, not on speed. Temperature rise of a zone of thickness h: ΔT = τ·d / (ρ·c·h), with ρc = 2.7×10⁶ J/m³/K, no latent heat, no dehydration, no conduction out. The serpentinite (antigorite) limit is about 570-620 °C, so a rise of a few hundred K can trigger dehydration.
 
 | Slide distance d | τ = 0.2 MPa, h = 3 km | τ = 0.2 MPa, h = 1 km | τ = 1 MPa, h = 3 km | τ = 1 MPa, h = 1 km |
 |------------------|----------------------|----------------------|--------------------|--------------------|
+| 100 km | 2 K | 7 K | 12 K | 37 K |
+| 300 km | 7 K | 22 K | 37 K | 111 K |
 | 500 km | 12 K | 37 K | 62 K | 185 K |
 | 931 km (v2 median misfit motion) | 23 K | 69 K | 115 K | 345 K |
 | 1,900 km (3,841 km split between two crusts) | 47 K | 141 K | 235 K | 704 K |
-| 3,841 km (v2 mean) | 95 K | 285 K | 474 K | 1,423 K |
+| 3,841 km (v2 mean separation) | 95 K | 285 K | 474 K | 1,423 K |
 
-**Reading.** DTAT's short slides (hundreds of km) are far gentler than one 3,800 km slide. If two facing crusts both slide over fixed keels, each moves about half the opening distance. A slip zone near 0.2 MPa heats by tens of K; one near 1 MPa and 1 km thick approaches melting at full distance. If all the heat reached the ocean, 1 MPa over the mean 3,841 km for the whole Pangea area (2.105×10¹⁴ m²) is 8×10²⁶ J, about 6 B. At 1,900 km, B is reached at about 0.35 MPa. Heat at 35 km depth does not reach the ocean quickly, so the real limit is melting and dehydration in the zone, not B. **What the stress of a real Moho slip layer is has not been found.** v2's drag at 37-138 MPa is for ductile asthenosphere and does not apply to a thin weak layer.
+(100 and 300 km rows added in draft 2, hand arithmetic.)
 
-### 8.3 What it breaks, or does not fix
-1. **Registration (the biggest test).** Cratonic crust today sits over a thick keel of about the same outline. If crust slid thousands of km over fixed keels, it had to land on a keel and stop. DTAT softens this, since most fragments end up submerged or elsewhere and only the survivors are "land," so the match would be statistical. But "stuck over a keel" needs a reason. The North China craton (crust without its original keel) is a mainstream counter-example that shows the match is not perfect. Non-age checks exist (keel edges against surface craton edges; seismic fabrics against surface structure). **Test T1 below.**
-2. **H9 is not solved.** Wherever crust pulls apart (Atlantic, Indian Ocean), bare mantle with no keel is exposed. v2 6.2: if the continent-bearing plates' carried floor goes back to its Pangea position and the Pacific-side floor stays fixed, **1.08×10⁸ km² is uncovered** (66% of the 1.64×10⁸ km², 302 times the H1 area limit, 301 B at 3.9×10¹⁴ J/m²). Exhumed mantle between stretched margins (C2) covers 21-85% at assumed widths of 100-400 km (needs 321 km on every margin, 468 km on passive ones). Intact new floor passes the heat cap (C3) only if heat extraction stays above about 300 m. The 136 transitional provinces (3.8×10⁷ km²) are about a quarter of the 1.64×10⁸ km², and most Atlantic and Indian floor is oceanic crust, not stranded continent. **A slide over fixed keels does not change these figures.**
-3. **A slip layer that weak is runaway.** At 0.2 MPa or less a tiny contrast in elevation or crustal thickness drives the motion. Stopping it in the right place is the registration problem again.
-4. **Isostasy (an open opportunity, not a result).** If keels are net dense (CKDT 14.2; v2 5.5: a purely thermal excess of about 2.3%, chemical lightness uncertain), crust that slides onto a keel sinks and crust that slides off rises. That might lower the land that arrives on keels and so help the flood, but real cratons sit at ordinary elevations, so the effect may be cancelled. Unchecked.
-5. **Sequence.** Whether the slide, the collapse (CKDT) and the collisions are one event, or follow each other, is not decided (Section 12).
+**Reading.** Accretion slides of tens to a few hundred km are gentle: under 40 K at 0.2 MPa, about 40-110 K at 1 MPa in a 1 km zone. The long slides of full separation are not. If all the heat reached the ocean, 1 MPa over 3,841 km for the whole Pangea area (2.105×10¹⁴ m²) is 8×10²⁶ J, about 6 B. Heat at 35 km depth does not reach the ocean quickly, so the real limit is melting and dehydration in the zone, not B. v2's drag at 37-138 MPa is for ductile asthenosphere and does not apply to a thin weak layer (DE-1).
 
-### 8.4 Tests for this hypothesis (none run)
-- **T1 Registration.** Compare the 114 craton polygons (Hasterok) with a lithosphere-thickness map. Measure how often craton crust sits over a thick keel and how far the outlines are offset. **Run 2026-11-25 against the Afonso et al. (2019) grid; result in Section 8.5, repeated with LITHO1.0, which agrees.**
-- **T2 Slip-stress budget.** For a Moho slip zone of 1-3 km: the largest stress that avoids melting, and whether serpentinite friction with near-lithostatic pore pressure is that low. **Run 2026-11-25; result in Section 8.6.**
-- **T3 Gap and H9.** Whether any version closes the 1.08×10⁸ km² gap without making new floor hot.
-- **T4 Isostatic effect of landing on a keel,** with the net-density sign from CKDT 14.2.
+### 8.3 What it leaves open
+1. **Registration.** If crust slid thousands of km over fixed keels, it had to land on a keel and stop. T1 (8.5) shows craton crust and thick lithosphere match well beyond random but only over a few hundred km, which fits the accretion picture (cratons stay near their keels, the rest moves around them). Long craton slides would need a landing mechanism (D3, D12).
+2. **H9, if the continents separate in the Flood.** Wherever crust pulls apart (Atlantic, Indian Ocean), bare mantle with no keel is exposed. v2 6.2: if the continent-bearing plates' carried floor goes back to its Pangea position and the Pacific-side floor stays fixed, **1.08×10⁸ km² is uncovered** (66% of the 1.64×10⁸ km², 302 times the H1 area limit, 301 B at 3.9×10¹⁴ J/m²). Exhumed mantle between stretched margins (C2) covers 21-85% at assumed widths of 100-400 km (needs 321 km on every margin, 468 km on passive ones). Intact new floor passes the heat cap (C3) only if heat extraction stays above about 300 m. The 136 transitional provinces (3.8×10⁷ km²) are about a quarter of the 1.64×10⁸ km², and most Atlantic and Indian floor is oceanic crust, not stranded continent. **A slide over fixed keels does not change these figures.** Accretion itself (convergence) makes no new floor.
+3. **A slip layer that weak is runaway.** At 0.2 MPa or less a tiny contrast in elevation or crustal thickness drives the motion. Stopping it in the right place is the registration problem again. For accretion, collision against a craton is a candidate stop.
+4. **Landing on a keel (an opportunity, not a result).** Crust added on top of a craton that sits on a fixed keel raises its surface (9.4). This is a candidate for re-emerging the cratons (A1, D13). If keels are net dense (CKDT 14.2; v2 5.5: a purely thermal excess of about 2.3%, chemical lightness uncertain), the isostatic response differs. Unchecked (T4).
+5. **Sequence.** Whether the slide, the collapse (CKDT) and the collisions are one event, or follow each other, is not decided (D10). In this draft the accretion is the second half; it may start earlier.
+
+### 8.4 Tests for this mechanism
+- **T1 Registration.** Compare the 114 craton polygons (Hasterok) with a lithosphere-thickness map. **Run 2026-11-25 with Afonso et al. (2019) and LITHO1.0, which agree (8.5).**
+- **T2 Slip-stress budget.** For a Moho slip zone of 1-3 km: the largest stress that avoids dehydration, and whether serpentinite friction with near-lithostatic pore pressure is that low. **Run 2026-11-25 (8.6).**
+- **T3 Gap and H9.** Whether any version closes the 1.08×10⁸ km² gap without making new floor hot. Needed only if separation falls in the Flood (D12).
+- **T4 Uplift from landing on a keel,** with the net-density sign from CKDT 14.2 (A1, D13).
+- **T5 Accretion paths (new).** From the province layer: which fragments converge on which cratons and belts, over what distances, against today's belts and the 33,900 km of closed contacts (9.3).
 
 ### 8.5 Result of T1 (2026-11-25, first pass, one thickness model)
 `scripts/registration_test.py`; log `results/registration_test_log.txt`; per-craton table `results/registration_test_cratons.csv`; data `data/afonso_2019/` (see its `PROVENANCE.md`). Lithosphere thickness from Afonso et al. (2019, GJI 217), a 0.2° grid (used at 0.4°). A "thick keel" is lithosphere of at least 150 km (the bottom of P9's range); 180 km is also shown. No ages are used.
@@ -218,7 +222,7 @@ The heat in the slip zone depends on the shear stress and the distance, not on s
 **Reading.**
 1. **The match is real but loose.** 67% is well outside the 28-44% that random landing on continental crust gives, so random landing is not the whole story. But a third of craton area is not on thick lithosphere, and the match falls to near the random level by about 1,000 km.
 2. **The earlier statement that craton and keel outlines match closely was too strong.** Thick lithosphere lies mostly (65%) under non-craton provinces, so keels are broader than the mapped cratons. Some of the 18 poorly matched "cratons" are small arcs and basins that the Hasterok cratons layer includes; some are classic cases of crust without its keel (the North China craton region, for example, shows low values).
-3. **What it means for the fixed-keel slip.** Not contradicted: the match is too loose to rule out slides of tens to a few hundred km. Not supported either: DTAT's slides of 500-3,800 km are longer than the distance over which the match survives (a 931 km offset gives about 42%, close to the 36% random level). The observed 67% therefore needs a landing mechanism, slides of a few hundred km or less, or pre-slide positions that were already matched. Section 8.3 item 1 remains open as a mechanism problem, not an observation problem.
+3. **What it means for the fixed-keel slip.** Not contradicted: the match is too loose to rule out slides of tens to a few hundred km. Not supported either: slides of 500-3,800 km are longer than the distance over which the match survives (a 931 km offset gives about 42%, close to the 36% random level). The observed 67% therefore needs a landing mechanism, slides of a few hundred km or less, or pre-slide positions that were already matched. **Draft 2 reading:** this is what the accretion picture expects. Cratons stay within a few hundred km of their keels, and the moving crust is the rest. The landing problem applies only to long craton slides (D12).
 4. **The test cannot say that the craton crust and keel formed together.** It measures only that they coincide today.
 
 **LITHO1.0 check (same day).** `T1_MODEL=litho1 python scripts/registration_test.py`; log `results/registration_test_log_litho1.txt`, table `results/registration_test_cratons_litho1.csv`; model: Pasyanos et al. (2014), the author's native files (`data/litho1_0/`, see its `PROVENANCE.md`), lithosphere thickness taken as LID-BOTTOM depth minus the model's surface, nearest mesh node (up to 75 km away).
@@ -238,19 +242,19 @@ The heat in the slip zone depends on the shear stress and the distance, not on s
 
 **Limits.** Each model is an inversion of present-day data (seismic, and in Afonso et al. also gravity, elevation, heat-flow and petrological data) and may follow the surface geology it was constrained by, so part of the match could be built in. The thickness-to-keel mapping is the model's, not a measurement of chemical depletion. Grid stride 0.4°; up to 3,000 points sampled per craton; the offset search is a flat-earth shift. The "best offset" search over 961 shifts always finds a good placement, so its 96% figure is only an upper bound.
 
-### 8.6 Result of T2 (2026-11-25, first pass, friction values from search summaries)
+### 8.6 Result of T2 (2026-11-25, first pass, friction values from search summaries; heat side restated in draft 2)
 `scripts/slip_stress.py`; log `results/slip_stress_log.txt`. Two sides of one number, the shear stress τ on the slip surface at the median craton Moho (39 km, normal stress σₙ = 1.07 GPa at 2,800 kg/m³; 35 km 0.96 GPa, 46 km 1.26 GPa).
 
-**What heating allows.** The slip zone heats by ΔT = τ·d / (ρc·h) (Section 8.2). The room it has is the gap between the craton Moho temperature (CKDT Section 25.1) and the antigorite limit, 595 °C (the middle of the 570-620 °C bracket), beyond which the serpentinite layer dehydrates.
+**What heating allows, as a requirement (draft 2).** The original caps took the craton Moho temperature from surface heat flow through a steady geotherm, which CKDT has retired (CKDT DE-6, P1). That table is now DE-4. Following CKDT's option D with A, the slip zone states the pre-slide Moho temperature it **needs**: no higher than 595 °C (the middle of the 570-620 °C antigorite bracket) minus the ΔT of Section 8.2.
 
-| Surface heat flow | Craton Moho | Room before 595 °C | Stress cap τmax, zone 1 km / 3 km, slide 931 km | Slide 3,841 km |
-|-------------------|-------------|--------------------|--------------------------------------------------|----------------|
-| 28 mW/m² | 363 °C | 232 K | 0.67 / 2.0 MPa | 0.16 / 0.49 MPa |
-| 36 mW/m² | 478 °C | 117 K | 0.34 / 1.0 MPa | 0.08 / 0.25 MPa |
-| 40 mW/m² (Archean mean) | 535 °C | 60 K | 0.17 / 0.52 MPa | 0.04 / 0.13 MPa |
-| 44 mW/m² | 592 °C | 3 K | about 0 | about 0 |
+| Slide | τ = 0.2 MPa, h = 1 km | τ = 1 MPa, h = 3 km | τ = 1 MPa, h = 1 km |
+|-------|-----------------------|---------------------|---------------------|
+| 100 km | Moho ≤ 588 °C | ≤ 583 °C | ≤ 558 °C |
+| 300 km | ≤ 573 °C | ≤ 558 °C | ≤ 484 °C |
+| 500 km | ≤ 558 °C | ≤ 533 °C | ≤ 410 °C |
+| 931 km | ≤ 526 °C | ≤ 480 °C | ≤ 250 °C |
 
-(For slides of 500 and 1,900 km the caps are in the log. The caps assume no latent heat. Dehydration absorbs heat, which would raise them; its size was not sourced. Each 100 kJ per kg of reacting rock absorbed is worth about 100 K.)
+(Hand arithmetic, no latent heat. Dehydration absorbs heat, which would relax these; each 100 kJ per kg of reacting rock absorbed is worth about 100 K. Its size was not sourced.) The only direct temperatures are xenolith values (CKDT 24.6): below 400 °C (Siberia) and 500-600 °C (Tanzania). Under P10 these are post-Flood or time-of-eruption values, so they show the range, not the pre-slide state. **Reading:** accretion slides of a few hundred km at 1 MPa or less need a Moho below about 480-590 °C, which is inside the measured range. Slides near 1,000 km at 1 MPa in a thin zone need a cold Moho (about 250 °C).
 
 **What friction gives.** τ = μ·σₙ·(1 − λ), where λ is pore-fluid pressure divided by the rock load.
 
@@ -270,34 +274,41 @@ At hydrostatic-like pore pressure (λ about 0.4), τ is 64 MPa even at μ = 0.1.
 **Fluid-pressure ratio needed** (39 km): for τ ≤ 1 MPa, λ ≥ 0.991 at μ = 0.1, ≥ 0.997 at 0.3, ≥ 0.9987 at 0.7; for τ ≤ 0.2 MPa, λ ≥ 0.998 (μ = 0.1) to 0.9997 (μ = 0.7).
 
 **Reading.**
-1. **A thin Moho slip layer works only if it is almost fully fluid-supported.** To stay under the heating cap (about 0.04-1.0 MPa for an Archean-mean craton) the layer needs λ of about 0.997-0.9998, so pore fluid within 0.02-0.3% of the rock load. That is the most a rock can hold before it hydrofractures. Friction alone, with any laboratory μ, cannot do it.
-2. **A self-lubricating feedback is conceivable but not modelled.** A dehydrating layer can supply fluid near the rock load, and shear heating drives the dehydration. It needs the fluid trapped for 150 days (very low permeability), a continuous supply from the reaction, and no drainage by hydrofracture first.
-3. **The weakest values may not apply at craton Moho temperatures.** Lizardite is the low-temperature serpentine; it probably gives way to antigorite above roughly 300 °C (from memory, not checked), and craton Moho temperatures are 360-590 °C. Antigorite is the stronger serpentine at room temperature (about 0.2 at 500 °C only in one mixture).
-4. **The laboratory tests are far from this setting.** Normal stresses of 4-120 MPa against about 1,070 MPa here, and metres of slip against 900-3,800 km. Slip at 0.3 m/s is in the range where friction weakens further, but not shown at this pressure.
-5. **The heat room is thin for the Archean-mean craton** (60 K; only 3 K at 44 mW/m²), as CKDT Section 25 already found.
+1. **A thin Moho slip layer works only if it is almost fully fluid-supported.** To keep τ at about 1 MPa or less the layer needs λ of about 0.99-0.9998, so pore fluid within 0.02-1% of the rock load. That is the most a rock can hold before it hydrofractures. Friction alone, with any laboratory μ, cannot do it.
+2. **A self-lubricating feedback is conceivable but not modelled.** A dehydrating layer can supply fluid near the rock load, and shear heating drives the dehydration. It needs the fluid trapped for the duration of the slide (74-221 days in DTAT's window, very low permeability), a continuous supply from the reaction, and no drainage by hydrofracture first.
+3. **The weakest values may not apply at craton Moho temperatures.** Lizardite is the low-temperature serpentine; it probably gives way to antigorite above roughly 300 °C (from memory, not checked). Antigorite is the stronger serpentine at room temperature (about 0.2 at 500 °C only in one mixture).
+4. **The laboratory tests are far from this setting.** Normal stresses of 4-120 MPa against about 1,070 MPa here, and metres of slip against hundreds of km. Slip at 0.05-0.6 m/s is in the range where friction weakens further, but not shown at this pressure.
+5. *(Original item 5, the thin heat room of an Archean-mean craton by heat flow, moved to DE-4.)*
 
-**Verdict.** Not ruled out, not shown. The slip layer's stress is no longer an unknown number; it is a condition: near-lithostatic fluid held for 150 days. The next step is a fluid-supply model (dehydration rate, permeability, trapped fluid volume, thermal pressurisation), not more friction data.
+**Verdict.** Not ruled out, not shown. The slip layer's stress is no longer an unknown number; it is a condition: near-lithostatic fluid held through the slide. The next step is a fluid-supply model (dehydration rate, permeability, trapped fluid volume, thermal pressurisation), not more friction data.
 
-**Limits.** Friction values from one search pass of abstracts and summaries; hydrostatic-like λ = 0.4 is an assumption; uniform shear in a 1 or 3 km zone; no conduction out of the zone (about 3.6 m in 150 days, negligible); no latent heat; the antigorite limit at 1 GPa is from conference abstracts (CKDT 21.2); the melting limit of the crust base was not sourced (the wet crust solidus is believed, from memory, to lie above the antigorite limit, so the dehydration limit is used as the tighter one). The dehydration heat source (Wicks and Whittaker 1965) was not readable.
+**Limits.** Friction values from one search pass of abstracts and summaries; hydrostatic-like λ = 0.4 is an assumption; uniform shear in a 1 or 3 km zone; no conduction out of the zone (about 3.6 m in 150 days, negligible); no latent heat; the antigorite limit at 1 GPa is from conference abstracts (CKDT 21.2); the melting limit of the crust base was not sourced (the wet crust solidus is believed, from memory, to lie above the antigorite limit, so the dehydration limit is used as the tighter one). The dehydration heat source (Wicks and Whittaker 1965) was not readable. Part B of the script's log (heat-flow caps) is DE-4.
 
 ---
 
-## 9. Collisions, uplift and the ten highest peaks
+## 9. Collisions, thickening, uplift and the ten highest peaks
 
 ### 9.1 What was carried
-- **The ten highest peaks** lie in the Himalayan Orogenic Belt (nine) and the Karakoram Province (K2), inside the Eurasian plate's Tibet and Pamir deformation zones (v2 `phase2b_peaks_provinces.txt`). That is where India meets Eurasia in the fit. DTAT's collision uplift has a concrete target: **8,091-8,849 m from a pre-Flood relief below 610 m.**
+- **The ten highest peaks** lie in the Himalayan Orogenic Belt (nine) and the Karakoram Province (K2), inside the Eurasian plate's Tibet and Pamir deformation zones (v2 `phase2b_peaks_provinces.txt`). That is where India meets Eurasia in the fit. DTAT's accretion uplift has a concrete target: **8,091-8,849 m from a pre-Flood relief below 610 m, visible by about Day 224.**
 - **India is the weak block in the fit** (Section 5): 16% area-weighted overlap, "partly physical" since its northern edge is crushed into Eurasia today.
-- **Collision-driven uplift (v1 13.7-13.8, flagged).** v1 converts convergence into surface uplift at 1-2% of the convergence distance. For 500, 1,000 and 2,000 km this gives 1,111-2,222, 2,222-4,444 and 4,444-8,889 m, v1 compared this with its own 1,000-6,000 m keel-loss subsidence target, which is withdrawn along with the keel-loss mechanism. The uplift now required is set by the peaks (about 7.5-8.2 km above a pre-Flood relief of under 610 m) and by the recession water budget. v1 also computed that the project's own tracked India-Asia convergence over a 74-day window (39 km) gives only about 130 m, which is local and too small. **Flagged:** the 1-2% ratio came from Himalaya-Tibet mainstream convergence totals, which depend on deep-time reconstructions (P1). The factor from thickening to surface uplift (about 1/4.5 in v1's numbers) was not re-derived. Treat the ratio as a borrowed, unverified number.
+- *(The v1 collision-uplift ratio of 1-2% of convergence is DE-3; replaced by 9.4.)*
 
-### 9.2 What is still open (carried from v1, unresolved)
-- Why a collision gives **lasting** uplift rather than a transient bump that isostasy relaxes. No relaxation dynamics are modelled.
-- Whether specific fragments follow paths that actually collide (v2 6.3: 7 of 16 misfits end up away from their block), rather than "enough of them, fast enough" being true on average.
-- The overshoot-and-ring shape. v1 reused a damped oscillator (ζ = 0.15) from its Phase 4, but its own search found real glacial-isostatic literature to be monotonic. The oscillator is a stylistic choice, **not carried into any verdict.** Overshoot and rebound remain a P6 target.
+### 9.2 What is still open
+- Why accretion gives **lasting** uplift rather than a transient bump (D4). Section 9.4 gives the lasting (isostatic) state; the path to it is not modelled.
+- Whether specific fragments follow paths that converge where today's belts are (D5, T5), rather than "enough of them, fast enough" being true on average (v2 6.3: 7 of 16 misfits end up away from their block).
+- The overshoot-and-ring shape. Overshoot and rebound remain a P6 target. v1's damped oscillator is DE-5.
 
 ### 9.3 Contacts and the suture budget (v2 6.4 and 5.4, carried)
-- No global suture-zone dataset was found. Three proxies from the Hasterok data: collision-zone plate boundaries (118 segments, 83,400 km; for example Rocky Mountain Frontal Thrust 3,863 km, Himalayan Main Boundary Thrust 3,259 km, Zagros Mountain Front Fault 2,409 km); 18 ophiolite complexes (2.55×10⁶ km²); and craton-to-belt contacts (222 contacts, **129,300 km**, 92% against orogenic belts; Asia 26,800 km, North America 26,400, Africa 24,600, Australia 15,100, South America 14,800, Europe 9,600, Antarctica 8,900, India and Middle East 3,100).
+- No global suture-zone dataset was found. Three proxies from the Hasterok data: collision-zone plate boundaries (118 segments, 83,400 km; for example Rocky Mountain Frontal Thrust 3,863 km, Himalayan Main Boundary Thrust 3,259 km, Zagros Mountain Front Fault 2,409 km); 18 ophiolite complexes (2.55×10⁶ km²); and craton-to-belt contacts (222 contacts, **129,300 km**, 92% against orogenic belts; Asia 26,800 km, North America 26,400, Africa 24,600, Australia 15,100, South America 14,800, Europe 9,600, Antarctica 8,900, India and Middle East 3,100). **The craton-to-belt contacts are the accretion fronts of this model:** belts piled against the cratons.
 - Five named sutures are in v2 `data\named_sutures.csv`. A named global list was not found (Furnes et al. 2014 was behind a login).
 - In the fitted Pangea layout, **149,900 km** of crust of different blocks touches, against **77,500 km today**. Four pairs that touch today but are not among Pangea's top ten (Eurasia-India 11,600 km, Africa-Eurasia 8,100, Arabia-Eurasia 7,200, Africa-Arabia 6,900) are the ones that **closed on each other**: 33,900 km, about 40% of the 83,400 km of collision-zone boundary. Eurasia-North America touches in both layouts (5,200 km in Pangea, 23,700 km now), so it did not open and close cleanly. These are lattice estimates that include overlap, not a test against named sutures.
+
+### 9.4 Uplift from thickening (new in draft 2, hand arithmetic)
+Two bounds, both physics and no ages (replacing the borrowed ratio of DE-3):
+- **Full isostasy (Airy).** Surface rise = Δh·(ρm − ρc)/ρm, with crust 2,800 and mantle 3,300 kg/m³: **0.15 km per km of added crust.** A 5 km plateau needs about 33 km of added crust. Raising the cratons back by CKDT's 0.5-0.8 km needs 3.3-5.3 km.
+- **Rigid keel (CKDT's own assumption for the collapse).** If the keel below does not move, added crust raises the surface by its own thickness: **1 km per km.** Re-emerging the cratons by 0.5-0.8 km then needs only 0.5-0.8 km of crust added on top or underneath.
+- **Which applies.** Today Tibet's crust is about twice normal thickness (about 70 km against 35 km, from memory, not sourced) and its plateau stands about 5 km high, which matches the Airy bound. So the **lasting** state of a thickened belt is Airy, and a belt built to that thickness stays up (A6). The rigid-keel response would be a transient that relaxes toward Airy (a candidate for the overshoot of P6; not modelled). The highest peaks stand 3-4 km above the plateau and are held by the strength of the crust, not by isostasy (not computed).
+- **Shortening needed.** Area conservation: crust of thickness H shortened from width W₀ to W thickens by H·(W₀/W − 1). Doubling 35 km crust needs a belt to shorten to half its width; for a 1,000 km wide belt that is 1,000 km of convergence, which is the scale of the closed contacts above, not of full separation.
 
 ---
 
@@ -305,8 +316,8 @@ At hydrostatic-like pore pressure (λ about 0.4), τ is 64 MPa even at μ = 0.1.
 
 v1 built a hypsometric volume-conservation solver (area against elevation, bisection for the sea level that holds a given water volume) using a 2° ETOPO1 grid. **The tool is carried; its results are not.**
 - **Validation (carried):** today's bathymetry and the 1,335,000,000 km³ ocean volume return a sea level of **+2.37 m** (against ~0 m). Grid statistics agree with NOAA's published values (ocean area 70.8% against 71.0%, mean ocean depth 3,695 m against 3,686 m, volume within 0.06%).
-- **Not carried:** the +3.68 m shift from wiring in 35 pairs (built on the oscillator and on Merdith 250 Ma positions); the wiring itself covered only 5.5% of grid cells.
-- **Next use:** v2's ETOPO 2022 grid is finer (0.25°, bedrock). A rebuild on that grid, with CKDT's water budget (H6), would test the recession claim in Section 6.3.
+- *(v1's +3.68 m result is DE-6.)*
+- **Next use:** v2's ETOPO 2022 grid is finer (0.25°, bedrock). A rebuild on that grid, with CKDT's water budget (H6) and the uplift of 9.4, would test re-emergence by accretion (6.3, A1-A3).
 
 ---
 
@@ -314,24 +325,21 @@ v1 built a hypsometric volume-conservation solver (area against elevation, bisec
 
 | Item | Source | Status | Why |
 |------|--------|--------|-----|
-| DTAT concept (fragments, differential collision, recession as selective re-emergence) | v1 `Theories.md`, 13.8 | **Carried** | The user's idea; restated in Section 1 |
+| DTAT concept (fragments, differential collision, recession as selective re-emergence) | v1 `Theories.md`, 13.8 | **Carried**, restated as accretion (draft 2) | The user's idea; Section 1 |
 | 647 continental + 136 transitional provinces | v1 13.8.1; v2 Phase 2 | **Carried (v2)** | Same data; v2 corrected four areas |
-| v1 size range 669-1,840,575 km² | v1 | **Flagged** | Used the faulty shapefile area field |
 | "18% permanently submerged" | v1 | **Corrected** | It is the transitional share. The share below sea level is 33.3% (v2 5.1) |
 | Nine-block Pangea fit, province check (631/647) | v2 Phase 3 | **Carried** | Clean-room, no ages |
 | Submerged provinces, Zealandia, sutures proxies | v2 Phase 5 | **Carried** | Computed from ETOPO 2022 and Hasterok |
-| Kinematics (3,841 km, 0.30 m/s), basal drag (H10), H9 routes C1-C3, 16 misfits, contacts | v2 Phase 6 | **Carried** | Clean-room |
-| Closure time table at 1.9 m/s (0.16-8.2 days) | v1 13.8 | **Recomputed** at 0.30 m/s: 1-52 days (hand arithmetic, Section 7.4) | 1.9 m/s peak speed has no re-checked derivation |
-| Collision-uplift ratio (1-2%) | v1 13.7 | **Flagged** | Derived from mainstream Himalaya convergence totals (P1); thickening-to-uplift factor not re-derived |
-| 35 conjugate pairs and their 250 Ma positions, "100% closer at 250 Ma, median 20%" | v1 13.8.2-13.8.3 | **Pairing carried (already in the v2 fit); 250 Ma positions and the cross-validation not carried** | Positions come from Merdith et al. (2021) via GPlates, a reconstruction built on dated data (P1). The cross-validation is not independent of mainstream reconstruction |
-| 647-fragment "shared per-plate rotation" layout (13.10-13.11), Day-0 polygons | v1 | **Not carried** | Each fragment's rotation is a Merdith 250 Ma plate rotation (P1). v2's own fit replaces it |
-| v1 hole/overlap numbers (955 / 2,276 sq-deg) | v1 13.11 | **Not carried** | Raw degrees with no latitude correction (v1 found this bias itself), and from the P1-conflicted layout |
-| Lost-continent candidates (Argoland, Greater Adria, Balkanatolia, Gulden Draak Knoll, Batavia Knoll; Mauritia already in the dataset as Mauritius Remnant) | v1 prompt 14; 13.11.3 | **Names only, unplaced** | Real literature candidates, but v1 placed them using Merdith rotations; areas of the last two (15,000 km² each) are v1 illustrative guesses |
+| Kinematics (3,841 km, 0.30 m/s), H9 routes C1-C3, 16 misfits, contacts | v2 Phase 6 | **Carried** | Clean-room; the 3,841 km sizes the separation problem (D12) |
+| Asthenospheric basal drag (H10, ≥ 350 B) | v2 6.1 | **Dead End (DE-1)** | Moves the keels, which the model holds fixed |
+| Closure times, v1 size range, 1.9 m/s | v1 13.8 | **Dead End (DE-2)** | Tests nothing; faulty areas; unsupported speed |
+| Collision-uplift ratio (1-2%) | v1 13.7 | **Dead End (DE-3)** | Borrowed from age-based convergence totals (P1); replaced by 9.4 |
+| Damped-oscillator uplift curve | v1 13.8.6, Phase 4 | **Dead End (DE-5)** | Stylistic; real GIA is monotonic (v1's own finding) |
+| Merdith-based items (250 Ma positions, 647-fragment layout, hole/overlap numbers, +3.68 m, lost-continent placements) | v1 13.8-13.11 | **Dead End (DE-6)** | P1 |
 | Hypsometric water-level solver | v1 13.9 | **Tool carried, results not** | Section 10 |
-| Damped-oscillator uplift curve | v1 13.8.6, Phase 4 | **Not carried into verdicts** | Stylistic; real GIA is monotonic (v1's own finding) |
-| Keel-loss subsidence as DTAT's starting point | v1 | **Not carried** | Struck in CKDT under P9 |
+| Keel-loss subsidence as DTAT's starting point | v1 | **Not carried** | Struck in CKDT under P9 (CKDT DE-1) |
 | v1 plate-motion animation, globe, renders, UI work, 110 regression tests | v1 Phases 3-10, 13.10 | **Not carried** | Presentation layer built on the 7-plate and 647-fragment layouts. Still in `Noah's Pangea v1` |
-| Fixed-keel crust slip | discussion 2026-11-25 | **New, untested** | Section 8 |
+| Fixed-keel crust slip | discussion 2026-11-25 | **The mechanism** | Section 8 |
 
 **Files left in place.** No code or data was copied from v1 or v2 into this folder. v2's `model\phase3b_fit.py`, `phase3e_province_check.py`, `phase5a_submerged.py` and `phase6a-c` and its `data\hasterok_2022\` are the inputs to reuse by path. v1's `model\phase13_water_level.py` and `fetch_global_hypsometry.py` are the only v1 code worth looking at again.
 
@@ -343,13 +351,15 @@ CKDT Section 23 holds the same table from the other side. Each file states what 
 
 | Direction | Item | Status |
 |-----------|------|--------|
-| CKDT gives DTAT | The cause of submergence (collapse of a layer at the crust base, released water) in place of the struck keel-loss version | Unresolved; CKDT's verdicts are open |
+| CKDT gives DTAT | The first half: submergence by collapse of the Moho layer (modes G, S, X, F), keels untouched; the drop to be reversed (about 0.5-0.8 km, CKDT 37.3) | Unresolved; CKDT's verdicts are open |
 | CKDT gives DTAT | Heat budget B, constraints H1-H5, H9, H10, H11, and the water budget H6 | Stated in CKDT Section 3; DTAT cites, does not copy |
-| CKDT gives DTAT | A possible slip layer: the serpentinite layer (CKDT 21); the Moho temperature of cratons (CKDT 24-25) | Candidate only; whether the layer is on the moving or fixed side is open |
+| CKDT gives DTAT | A possible slip layer: the serpentinite layer (CKDT 21); measured craton Moho temperatures (CKDT 24.6, xenoliths only, read under P10) | Candidate only; the heat-flow Moho temperatures of CKDT 24-25 are a CKDT Dead End (DE-6) and DTAT no longer uses them (DE-4 here) |
 | CKDT gives DTAT | Crack lines along province boundaries that could vent water (CKDT 22) | Geometry only |
+| CKDT gives DTAT | Motion, new ocean floor, uplift and peaks (CKDT DE-14) | **Accepted** as DTAT's (H9, H10, Sections 6.4, 9) |
+| DTAT gives CKDT | The second half: re-emergence of the land by accretion, and the 33.3% left submerged | Sections 1, 6; CKDT does not address recession |
 | DTAT gives CKDT | Whether fragmented, sliding crust behaves as the venting model needs, and whether collisions close or re-open vents | Not examined |
-| DTAT gives CKDT | The slip-zone heat and the order of events (slide, collapse, collision) | Section 8.2 gives the first numbers; sequence undecided |
-| DTAT gives CKDT | Recession of the flood and the submerged share (33.3%) | Section 6; CKDT does not address recession |
+| DTAT gives CKDT | The slip-zone heat and the order of events (collapse, slide, collision) | Section 8.2; sequence undecided (D10) |
+| DTAT gives CKDT | Scour (CKDT mode X) and the Moho slip may be one process: material sheared out from under the land is what the slip layer carries | Not examined |
 | Shared | The registration test, H9 and H10 | Section 8.4; both files list them |
 
 **Rule for this file.** No DTAT verdict rests on a CKDT result that CKDT marks open, and (CKDT's rule, kept) no CKDT verdict rests on DTAT.
@@ -360,17 +370,19 @@ CKDT Section 23 holds the same table from the other side. Each file states what 
 
 | ID | Problem | Status |
 |----|---------|--------|
-| D1 | **H10:** a weak layer and energy source for crust moving hundreds to thousands of km in 150 days | Asthenospheric drag fails by 350× (7.2). Moho slip layer: T2 run (Section 8.6): needs pore fluid within about 0.02-0.3% of the rock load; conceivable via dehydration but no fluid-supply model yet |
-| D2 | **H9:** 1.08×10⁸ km² of new floor | Not solved (8.3, v2 6.2) |
-| D3 | **Registration** of craton crust over keels after sliding | T1 run (Section 8.5): match is real (67% on thick lithosphere against a 36% random-landing null) but loose; slides over about 500 km exceed the distance over which it survives. Needs a landing mechanism. LITHO1.0 gives the same picture (70% against 42%) |
-| D4 | Lasting collision uplift, not a transient bump | Not modelled |
-| D5 | Fragment paths: do the specific provinces actually collide where today's belts are, and not where there are none | Not tested beyond 16 misfits (7 of which end away from their block) |
-| D6 | Whether the 33.3% submerged crust matches the uncollided fraction | Not tested |
-| D7 | The 1-2% convergence-to-uplift ratio is a borrowed mainstream number (P1) | Needs a physical derivation or replacement |
+| D1 | **H10:** a weak layer and energy source for crust moving the distances accretion needs (tens to hundreds of km) in the second half | Moho slip layer: T2 (8.6) needs pore fluid within about 0.02-1% of the rock load; conceivable via dehydration but no fluid-supply model yet. Heat: inside the measured Moho range for slides of a few hundred km at 1 MPa or less (8.6) |
+| D2 | **H9:** 1.08×10⁸ km² of new floor, if separation falls in the Flood | Not solved (8.3, v2 6.2) |
+| D3 | **Registration** of craton crust over keels | T1 (8.5): match is real (67-70% against 36-42% random) but holds only over a few hundred km. Fits accretion with cratons near their keels; long craton slides need a landing mechanism (D12) |
+| D4 | Lasting uplift, not a transient bump | Lasting state is Airy (9.4); the path is not modelled |
+| D5 | Accretion paths: do the specific provinces converge where today's belts are, and not where there are none | Not tested beyond 16 misfits (T5) |
+| D6 | Whether the 33.3% submerged crust matches the unaccreted fraction | Not tested |
 | D8 | A named global suture list | Not found; proxies only |
-| D9 | The faulty shapefile areas (four provinces) in v1's figures | v2 corrected; v1 figures not re-run |
-| D10 | Sequence: slide, collapse, collisions | Undecided |
+| D10 | Sequence: collapse, slide, collisions | Undecided; accretion is placed in the second half (P2) |
 | D11 | No pre-Flood kinematic or paleomagnetic check is possible without ages | Accepted limit of P1 |
+| D12 | **Separation.** Whether the 3,841 km opening from the fitted Pangea to today happens in the Flood, and by what. It brings H9 (D2), long slides with a landing problem (D3) and slip heat near or past the limits (8.2) | **Open; not a gate on accretion.** Owner's decision whether it belongs in DTAT's window (Section 15) |
+| D13 | **Craton re-emergence.** How the craton interiors come back up from CKDT's drop of about 0.5-0.8 km | 0.5-0.8 km of added crust on a rigid keel, 3.3-5.3 km under full isostasy (9.4); no mechanism shown (T4) |
+
+D7 (borrowed uplift ratio) and D9 (v1's faulty areas) are closed into DE-3 and DE-2.
 
 ---
 
@@ -378,51 +390,193 @@ CKDT Section 23 holds the same table from the other side. Each file states what 
 
 | # | Item | Resolution |
 |---|------|------------|
-| 1 | v1 and v2 differ: v1 used Merdith 250 Ma reconstructions; v2 is clean-room | R3: v2 used; v1 reconstruction-based items not carried (Section 11) |
+| 1 | v1 and v2 differ: v1 used Merdith 250 Ma reconstructions; v2 is clean-room | R3: v2 used; v1 reconstruction-based items in DE-6 |
 | 2 | v1's "18% submerged" mixed up area class with elevation | Corrected to 33.3% below sea level (Section 6.1) |
-| 3 | v1's 1.9 m/s closure speed has no re-checked source | Recomputed at v2's 0.30 m/s (Section 7.4) |
-| 4 | Fixed-keel slip would change which fragments carry keels, and P9 | Section 8; registration test T1 first |
+| 3 | v1's 1.9 m/s closure speed has no re-checked source | Recomputed at 0.30 m/s in draft 1; the whole table is now DE-2 |
+| 4 | Fixed-keel slip would change which fragments carry keels, and P9 | Section 8; registration test T1 run |
 | 5 | The DTAT text in v1 `Theories.md` still assumes keel-loss submergence | Superseded by Section 1 of this file. The v1 file is left unchanged as an archive |
 | 6 | Folder and file naming (the instruction's quoting was ambiguous) | Folder and file are named `Differential Terrane Accretion Theory (DTAT)`, matching CKDT's convention |
-| D-A | Decision (user, 2026-11-25): give DTAT its own folder and document, separate from CKDT | Done in this draft |
-| D-B | Decision (user, 2026-11-25): crust slip over fixed keels is a candidate to explore in DTAT, not yet in CKDT | Section 8 |
+| D-A | Decision (user, 2026-11-25): give DTAT its own folder and document, separate from CKDT | Done in draft 1 |
+| D-B | Decision (user, 2026-11-25): crust slip over fixed keels is a candidate to explore in DTAT | Section 8; now the mechanism (draft 2) |
 | 7 | My earlier statement that craton crust "almost always sits over a thick keel of about the same outline" was too strong | T1 (Section 8.5): 67% of craton area on lithosphere ≥ 150 km; 65% of thick lithosphere lies under non-craton provinces |
+| D-C | Decision (user, 2026-11-29): DTAT is the second half of the Flood; the waters subsiding is landmass accretion, rebuilding land and mountains from the submerged cratons; dead-end gates go to a Dead Ends section | Draft 2: Sections 1, 2 (P2, P10), 6.3-6.4, 9.4, 18 |
+| 8 | T2's heat caps used heat-flow Moho temperatures from a steady geotherm, which CKDT retired (CKDT DE-6) | Restated as a requirement (8.6); old table DE-4 |
+| 9 | Whole-lithosphere basal drag contradicted the fixed keels the model rests on | DE-1 |
+| 10 | Sections 1, 6.3, 8.1, 8.3 and 9.2 were reworded around accretion, not removed | Draft 1 wording is in git history (commit 4682482 and earlier) |
 
 ---
 
-## 15. Plan (nothing started)
+## 15. Next steps (rewritten 2026-11-29; present this section when asked "what's next?")
 
-1. **Phase A: re-verify carried numbers** as CKDT's Section 14 did: area correction (D9), the v2 logs against their scripts, the 1,111-8,889 m uplift grid.
-2. **Phase B1: registration test T1.** Done with two models (Section 8.5: Afonso et al. 2019 and LITHO1.0, which agree). Next: look for a landing mechanism, or limit slide distances.
-3. **Phase B2: Moho slip-zone stress budget T2.** First pass done (Section 8.6). Next: a fluid-supply model (dehydration rate, permeability, trapped fluid, thermal pressurisation) and the heat absorbed by dehydration; read the friction papers in full.
-4. **Phase B3: fragment paths and collisions** from v2's fitted layout at 0.30 m/s: which provinces collide, where, in what order, against today's belts and the 33,900 km of closed contacts.
-5. **Phase B4: H9** (shared with CKDT).
-6. **Phase B5: lasting collision uplift** and the ten peaks.
-7. **Phase B6: recession and water level** on the 0.25° ETOPO 2022 grid with CKDT's water budget.
+1. **Owner's decision: separation (D12).** Is the 3,841 km opening from the fitted Pangea to today part of DTAT's window, a separate problem, or partly before the Flood (v2's route (b))? Accretion does not need the answer; H9 and long slides do.
+2. **T5 accretion paths.** From v2's fitted layout and the province layer: which fragments converge on which cratons and belts, over what distances, against today's 83,400 km of collision-zone boundary and the 33,900 km of closed contacts.
+3. **T4 and D13: craton re-emergence.** Where 0.5-5 km of crust could be added to the cratons (thrust sheets, underplating, the scour material of CKDT mode X), and the isostatic response with the keel's net-density sign.
+4. **Uplift path (D4) and the peaks.** From the 9.4 bounds: a relaxation estimate from rigid-keel to Airy (for P6's overshoot), and the crustal strength that holds 3-4 km of peak above the plateau.
+5. **T2 follow-up.** A fluid-supply model (dehydration rate, permeability, trapped fluid, thermal pressurisation) and the heat absorbed by dehydration; read the friction papers in full.
+6. **Re-emergence and water level** on the 0.25° ETOPO 2022 grid with CKDT's water budget and the 9.4 uplift (A1-A3, D6).
+7. **Re-verify carried numbers** as CKDT's Section 14 did (v2 logs against their scripts).
+8. **H9 (T3)**, shared with CKDT, if step 1 puts separation in the Flood.
 
 ---
 
 ## 16. Sources
 
-Primary (via v2, `Noah's Pangea v2\sources\README.md`): S09 Hasterok et al. (2022) and repository; S13 ETOPO 2022 (NOAA); S14 Mortimer et al. (2017), GSA Today 27(3); S15 Pearson et al. (2021), Nature 596 (abstract and snippets only); S16 Hirth and Kohlstedt (olivine flow laws); S19-S23 secondary pages on sutures and ophiolites (Wikipedia, summarised).
+Primary (via v2, `Noah's Pangea v2\sources\README.md`): S09 Hasterok et al. (2022) and repository; S13 ETOPO 2022 (NOAA); S14 Mortimer et al. (2017), GSA Today 27(3); S15 Pearson et al. (2021), Nature 596 (abstract and snippets only); S16 Hirth and Kohlstedt (olivine flow laws, used only in DE-1); S19-S23 secondary pages on sutures and ophiolites (Wikipedia, summarised).
 From v1 (not re-verified): Merdith et al. (2021) *Earth-Science Reviews* (reconstruction, **not used**); Eakins and Sharman (2010/2012) NOAA hypsometry; Advokaat and van Hinsbergen (2024) *Gondwana Research* 128 (Argoland); van Hinsbergen et al. (2019) *Gondwana Research* (Greater Adria); Licht et al. (2022) *Earth-Science Reviews* (Balkanatolia); Gibbons, Whittaker and Müller (2013) and Gibbons et al. (2016) *Gondwana Research* (Gulden Draak and Batavia knolls); Torsvik et al. (2013) and Ashwal et al. (2017) (Mauritia).
 Added 2026-11-25 for T1: Afonso, Salajegheh, Szwillus, Ebbing and Gaina (2019), *Geophysical Journal International* 217, 1602-1628, doi:10.1093/gji/ggz094 (lithospheric thickness grid from the EarthByte GPlates portal; `data/afonso_2019/PROVENANCE.md`). LITHO1.0 (Pasyanos, Masters, Laske and Ma 2014, JGR 119, 2153-2173, doi:10.1002/2013JB010626; from igppweb.ucsd.edu/~gabi/litho1.0.html; `data/litho1_0/PROVENANCE.md`) was used as the second model.
 Added 2026-11-25 for T2 (search summaries only; not read in full): Moore, Lockner and colleagues (1996-1997), USGS Open-File Report 96-702 (`pubs.usgs.gov/of/1996/0702/report.pdf`) and "Strengths of serpentinite gouges at elevated temperatures"; Tesei et al. (2018) on mineralogically controlled serpentinite friction; Reinen and colleagues (lizardite and antigorite rate dependence); a 2024 antigorite-quartz friction study (Cardiff, `orca.cardiff.ac.uk/171470`); Proctor et al. (2014), "Dynamic weakening of serpentinite gouges and bare surfaces at seismic slip rates", JGR Solid Earth; Brantut et al. (2016), Geology. The heat of dehydration (Wicks and Whittaker 1965, American Mineralogist 50) was not readable (the site returned a web page, not the PDF).
-CKDT sections used: 3 (constraints), 4.5, 14.2, 21, 22, 24, 25, 27.5.
+CKDT sections used: 3 (constraints), 14.2, 21, 22, 24.6, 27.5, 36.2, 37, 38 (DE-2, DE-6, DE-14).
 
 ---
 
 ## 17. Figure index
 
-Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03 and 05 use hand arithmetic (Sections 7.4 and 8.2); the rest quote v2.
+Eight figures in `images/` (each as `.png` and `.svg`), numbered from the simplest to the most complex. They are drawn by `scripts/draw_images.py`, which cites the section for each number. Figures 01, 04 and 06 are schematics and not to scale. Figures 03 and 05 use hand arithmetic; the rest quote v2. **All eight were drawn before the draft 2 pass** and use draft 1 wording ("collision", "150 days").
 
 | # | File | Shows | Section |
 |---|------|-------|---------|
 | 01 | `images/01_core_idea` | Fragments before, during and after: collided ones rise, the rest stay submerged | 1, 6.3 |
 | 02 | `images/02_fragments_and_submergence` | 647 continental and 136 transitional provinces; 33.3% of the crust below sea level; correction to v1's "18%" | 4, 6.1 |
-| 03 | `images/03_closure_times` | Days to cross a fragment's own width at 0.30 m/s, against the 74-day and 150-day windows | 7.4 |
+| 03 | `images/03_closure_times` | Days to cross a fragment's own width at 0.30 m/s | **Dead End DE-2** |
 | 04 | `images/04_fixed_keel_crust_slip` | Cross-section of the fixed-keel crust slip: before, during, after | 8 |
 | 05 | `images/05_slip_zone_heating` | Slip-zone temperature rise against distance, stress and zone thickness | 8.2 |
 | 06 | `images/06_registration_test` | The crust-over-keel registration problem and test T1 (subtitle gives the T1 result) | 8.3-8.5 |
-| 07 | `images/07_what_sliding_does_not_fix` | H9 uncovered floor (1.08×10⁸ km²) and H10 asthenosphere drag (at least 350 × B) | 7.2, 8.3 |
-| 08 | `images/08_dtat_ckdt_interface_and_open_problems` | What each theory supplies, coloured by status, and the shared open problems | 12, 13 |
+| 07 | `images/07_what_sliding_does_not_fix` | Left: H9 uncovered floor (1.08×10⁸ km², D12). Right: asthenosphere drag (at least 350 × B), **Dead End DE-1** | 8.3, DE-1 |
+| 08 | `images/08_dtat_ckdt_interface_and_open_problems` | What each theory supplies, coloured by status, and the shared open problems (draft 1 status) | 12, 13 |
+
+---
+
+## 18. Dead Ends (written 2026-11-29, streamlining pass)
+
+**What this section is.** Material removed from the working model because it did not serve the goal (Section 1), rested on an input the premises forbid, or set a pass/fail gate that was wrong. Nothing here was deleted: each entry gives what it was, why it is a dead end, what would bring it back, and the original text, unchanged except that its headings are pushed down a level. The scripts and figures behind these entries are kept in `scripts/`, `results/` and `images/`. **Rule:** a Dead End is resurrected only by stating which condition below has been met, and the item then returns to the main text with that reason.
+
+**Not dead ends (kept in the main text on purpose):** new ocean floor (H9, D2), the separation problem (D12), the slip layer's fluid support (T2, D1), registration (T1, D3), lasting uplift (D4), accretion paths (D5), the 33.3% left submerged (D6), craton re-emergence (D13) and the keel limit (P9). Each is a real problem for the goal, not an encumbrance.
+
+| ID | Dead end | Why | Resurrect if |
+|----|----------|-----|--------------|
+| DE-1 | Basal drag of the whole lithosphere through the asthenosphere (old 7.2; "fails H10 by 350 × B"; figure 07 right panel) | It moves the keels with the crust. The model holds the keels fixed and moves crust over them (P9, Section 8, CKDT's name). The verdict was a gate on a mechanism the model does not use | Keels are shown to have moved with the crust in the Flood (for example, if T1-type registration proves exact over thousands of km) |
+| DE-2 | Closure-time table (old 7.4), v1's 1.9 m/s speed, v1's size range and the faulty shapefile areas (old D9); figure 03 | The time to cross one's own diameter tests nothing: every row passes, and it says nothing about whether a fragment meets a partner. The size range used the faulty area field | A path model (T5) needs a per-fragment timing check |
+| DE-3 | Collision uplift as 1-2% of convergence distance (old 9.1, old D7) | Borrowed from mainstream Himalaya-Tibet convergence totals, which rest on deep-time reconstructions (P1); thickening-to-uplift factor never derived | n/a: replaced by isostasy and area conservation (9.4) |
+| DE-4 | T2 heat caps from heat-flow Moho temperatures (old 8.6 table, old reading 5; `results/slip_stress_log.txt` part B) | Built on a steady-state geotherm, which CKDT retired (CKDT DE-6, P1) | CKDT adopts its option B (steady state as a created condition) |
+| DE-5 | v1's damped-oscillator uplift curve (ζ = 0.15) | Stylistic; v1's own search found real glacial-isostatic rebound to be monotonic | A physical relaxation model (rigid keel to Airy, 9.4) shows overshoot |
+| DE-6 | v1 items built on Merdith et al. (2021) reconstructions: 250 Ma positions of 35 conjugate pairs and their cross-validation; the 647-fragment "shared per-plate rotation" layout and Day-0 polygons; hole/overlap numbers (955 / 2,276 sq-deg); the +3.68 m water-level shift; placements of lost-continent candidates | P1 (age-based reconstruction); the hole/overlap numbers also lack latitude correction | Placement by non-age geometry (as v2's fit does) |
+| DE-7 | The 150 days of prevailing waters as DTAT's clock (speeds 0.30 m/s; "fluid trapped for 150 days") | DTAT is the second half of the Flood (D-C); its window is Day 150-371, with the mountain tops by Day 224 | D10 puts the slide in the first half, alongside the collapse |
+
+### DE-1 Basal drag in the asthenosphere
+
+*Original text, old Section 7.2:*
+
+##### 7.2 Basal drag in the asthenosphere fails (H10, v2 6.1)
+If the layer that shears is the asthenosphere (uniform shear over 100 or 200 km at 0.30 m/s, moving area 3.4×10¹⁴ m² including carried floor, olivine flow laws from Hirth and Kohlstedt):
+
+| Layer | Stress needed | Energy in 150 d | × budget B | Heating of the sheared layer |
+|-------|---------------|-----------------|-----------|-------------------------------|
+| Wet, 1,650 K | 37-46 MPa | 4.9-6.0×10²⁸ J | 350-430 | 180-440 K |
+| Wet, 1,500 K | 113-138 MPa | 1.5-1.8×10²⁹ J | 1,060-1,300 | 550-1,340 K |
+| Dry | 222-951 MPa | 2.9×10²⁹-1.3×10³⁰ J | 2,100-8,900 | 1,100-9,200 K |
+
+**A 150-day breakup of the whole Pangea layout by basal drag is not supported.** The dissipation is deep (H3 passes in location) but at least 350 times B, and it heats the layer by 180 K or more, which probably melts it (solidus not checked). Slab pull over a 4,000 km plate gives only about 8 MPa (from memory). No energy source named so far reaches 5×10²⁸ J (keel drips 0.9-8×10²⁶ J; runaway subduction, rejected, 1×10²⁸ J). This is the origin of H10.
+
+v2 left three ways forward open (v2 "Questions before Phase 7"): (a) a thin weak lubricating layer that cuts the drag; (b) a shorter distance, with part of the opening done before the Flood; (c) carry H10 as an open problem. **Section 8 is route (a).**
+
+*Original text, old Section 8.1, second bullet:* **H10's deep-dissipation branch (Section 7.2) is avoided.** Nothing moves below the Moho, so dissipation is in one thin zone at about 35 km, insulated by the crust above (conduction through 10 km takes 3×10⁶ years). The mass that moves is crust only.
+
+*Original text, old D1 status:* Asthenospheric drag fails by 350× (7.2).
+
+### DE-2 Closure times, v1 speed and sizes
+
+*Original text, old Section 7.4:*
+
+##### 7.4 Closure times, recomputed at 0.30 m/s (hand arithmetic)
+v1's table (closure of 0.16-8.2 days for all 647 provinces) used a peak speed of 1.9 m/s from v1's old plate-speed curve, whose derivation I have not re-checked. **That speed is not carried.** At the v2 mean of 0.30 m/s (25.9 km/day), closure time is the fragment's diameter (√area) divided by speed:
+
+| Fragment | Area (km²) | Diameter (km) | Closure time at 0.30 m/s |
+|----------|-----------|---------------|---------------------------|
+| Smallest province (v1 figure) | 669 | 26 | 1.0 day |
+| Average of 1,000 fragments | 148,000 | 385 | 14.8 days |
+| Average of 500 | 296,000 | 544 | 21 days |
+| Average of 100 | 1,480,000 | 1,217 | 47 days |
+| Largest province (v1 figure) | 1,840,575 | 1,357 | 52 days |
+
+All are inside the 74-day window of v1 and inside the 150 days of prevailing waters. "Closure" here is only the time to cross one's own diameter. It says nothing about whether a fragment's path leads to a partner. That is still open.
+
+*Original text, old Section 4 bullets:* **Area correction (v2 obstacle 5).** The shapefile `area` field is wrong for four provinces (Lhasa Terrane and Gangdese Arc share a value; Karakoram and Ladakh differ by 25-35% from their geometry). v2 recomputed all areas from the polygon geometry. v1 used the shapefile field, so v1's size range (669 to 1,840,575 km²) has not been re-checked against the corrected areas. **Flagged.** / **Size spread.** Three-plus orders of magnitude (v1), from about 700 km² to about 1.8×10⁶ km².
+
+*Original rows, old Sections 11 and 13:*
+
+| Item | Source | Status | Why |
+|------|--------|--------|-----|
+| v1 size range 669-1,840,575 km² | v1 | **Flagged** | Used the faulty shapefile area field |
+| Closure time table at 1.9 m/s (0.16-8.2 days) | v1 13.8 | **Recomputed** at 0.30 m/s: 1-52 days (hand arithmetic, Section 7.4) | 1.9 m/s peak speed has no re-checked derivation |
+
+| ID | Problem | Status |
+|----|---------|--------|
+| D9 | The faulty shapefile areas (four provinces) in v1's figures | v2 corrected; v1 figures not re-run |
+
+### DE-3 The 1-2% convergence-to-uplift ratio
+
+*Original text, old Section 9.1, third bullet:* **Collision-driven uplift (v1 13.7-13.8, flagged).** v1 converts convergence into surface uplift at 1-2% of the convergence distance. For 500, 1,000 and 2,000 km this gives 1,111-2,222, 2,222-4,444 and 4,444-8,889 m, v1 compared this with its own 1,000-6,000 m keel-loss subsidence target, which is withdrawn along with the keel-loss mechanism. The uplift now required is set by the peaks (about 7.5-8.2 km above a pre-Flood relief of under 610 m) and by the recession water budget. v1 also computed that the project's own tracked India-Asia convergence over a 74-day window (39 km) gives only about 130 m, which is local and too small. **Flagged:** the 1-2% ratio came from Himalaya-Tibet mainstream convergence totals, which depend on deep-time reconstructions (P1). The factor from thickening to surface uplift (about 1/4.5 in v1's numbers) was not re-derived. Treat the ratio as a borrowed, unverified number.
+
+*Original rows:*
+
+| Item | Source | Status | Why |
+|------|--------|--------|-----|
+| Collision-uplift ratio (1-2%) | v1 13.7 | **Flagged** | Derived from mainstream Himalaya convergence totals (P1); thickening-to-uplift factor not re-derived |
+
+| ID | Problem | Status |
+|----|---------|--------|
+| D7 | The 1-2% convergence-to-uplift ratio is a borrowed mainstream number (P1) | Needs a physical derivation or replacement |
+
+### DE-4 T2 heat caps from heat-flow Moho temperatures
+
+*Original text, old Section 8.6:*
+
+**What heating allows.** The slip zone heats by ΔT = τ·d / (ρc·h) (Section 8.2). The room it has is the gap between the craton Moho temperature (CKDT Section 25.1) and the antigorite limit, 595 °C (the middle of the 570-620 °C bracket), beyond which the serpentinite layer dehydrates.
+
+| Surface heat flow | Craton Moho | Room before 595 °C | Stress cap τmax, zone 1 km / 3 km, slide 931 km | Slide 3,841 km |
+|-------------------|-------------|--------------------|--------------------------------------------------|----------------|
+| 28 mW/m² | 363 °C | 232 K | 0.67 / 2.0 MPa | 0.16 / 0.49 MPa |
+| 36 mW/m² | 478 °C | 117 K | 0.34 / 1.0 MPa | 0.08 / 0.25 MPa |
+| 40 mW/m² (Archean mean) | 535 °C | 60 K | 0.17 / 0.52 MPa | 0.04 / 0.13 MPa |
+| 44 mW/m² | 592 °C | 3 K | about 0 | about 0 |
+
+(For slides of 500 and 1,900 km the caps are in the log. The caps assume no latent heat. Dehydration absorbs heat, which would raise them; its size was not sourced. Each 100 kJ per kg of reacting rock absorbed is worth about 100 K.)
+
+*Old reading 1 (first sentence):* To stay under the heating cap (about 0.04-1.0 MPa for an Archean-mean craton) the layer needs λ of about 0.997-0.9998, so pore fluid within 0.02-0.3% of the rock load.
+
+*Old reading 3 (tail):* ... and craton Moho temperatures are 360-590 °C.
+
+*Old reading 5:* **The heat room is thin for the Archean-mean craton** (60 K; only 3 K at 44 mW/m²), as CKDT Section 25 already found.
+
+*Old Section 8.2 note:* (CKDT Section 25 shows the Moho is already at 400-600 °C under cratons, and the serpentinite limit is about 570-620 °C, so a rise of a few hundred K can trigger dehydration.)
+
+### DE-5 Damped-oscillator uplift curve
+
+*Original text, old Section 9.2, third bullet:* The overshoot-and-ring shape. v1 reused a damped oscillator (ζ = 0.15) from its Phase 4, but its own search found real glacial-isostatic literature to be monotonic. The oscillator is a stylistic choice, **not carried into any verdict.** Overshoot and rebound remain a P6 target.
+
+*Original row:* | Damped-oscillator uplift curve | v1 13.8.6, Phase 4 | **Not carried into verdicts** | Stylistic; real GIA is monotonic (v1's own finding) |
+
+### DE-6 Reconstruction-based v1 items
+
+*Original rows, old Section 11:*
+
+| Item | Source | Status | Why |
+|------|--------|--------|-----|
+| 35 conjugate pairs and their 250 Ma positions, "100% closer at 250 Ma, median 20%" | v1 13.8.2-13.8.3 | **Pairing carried (already in the v2 fit); 250 Ma positions and the cross-validation not carried** | Positions come from Merdith et al. (2021) via GPlates, a reconstruction built on dated data (P1). The cross-validation is not independent of mainstream reconstruction |
+| 647-fragment "shared per-plate rotation" layout (13.10-13.11), Day-0 polygons | v1 | **Not carried** | Each fragment's rotation is a Merdith 250 Ma plate rotation (P1). v2's own fit replaces it |
+| v1 hole/overlap numbers (955 / 2,276 sq-deg) | v1 13.11 | **Not carried** | Raw degrees with no latitude correction (v1 found this bias itself), and from the P1-conflicted layout |
+| Lost-continent candidates (Argoland, Greater Adria, Balkanatolia, Gulden Draak Knoll, Batavia Knoll; Mauritia already in the dataset as Mauritius Remnant) | v1 prompt 14; 13.11.3 | **Names only, unplaced** | Real literature candidates, but v1 placed them using Merdith rotations; areas of the last two (15,000 km² each) are v1 illustrative guesses |
+
+*Original text, old Section 10, second bullet:* **Not carried:** the +3.68 m shift from wiring in 35 pairs (built on the oscillator and on Merdith 250 Ma positions); the wiring itself covered only 5.5% of grid cells.
+
+### DE-7 The 150-day clock
+
+*Original text, old Section 7.1 (tail):* Area-weighted mean **3,841 km, 0.30 m/s in 150 days** (371 days: 0.12 m/s; spread over the 4,370 years since the Flood it needs 17,600 times the present rate, with the present rate assumed at 5 cm/yr). Speed itself is not a physical limit; the cost is dissipation.
+
+*Original text, old Section 8.6 reading 2 (tail):* It needs the fluid trapped for 150 days (very low permeability), a continuous supply from the reaction, and no drainage by hydrofracture first.
+
+*Original text, old P2:* Flood at Ussher's AM 1656, about 4,370 years ago. 371 days in total, 150 days of prevailing waters (v1 used a 74-day recession window, Day 150-224).
+
+*Original text, old H10:* **H10 (motion).** Name the energy and the weak layer that move blocks about 3,800 km in 150 days, with dissipation staying deep and below melting.
+
+*Original text, old D1:* | D1 | **H10:** a weak layer and energy source for crust moving hundreds to thousands of km in 150 days | Asthenospheric drag fails by 350× (7.2). Moho slip layer: T2 run (Section 8.6): needs pore fluid within about 0.02-0.3% of the rock load; conceivable via dehydration but no fluid-supply model yet |
