@@ -328,7 +328,7 @@ Still in use: Hasterok's provinces, ETOPO 2022 heights, the submerged shares and
 
 ![Interface](images/08_dtat_ckdt_interface_and_open_problems.png)
 
-**Rule.** No DTAT verdict counts a CKDT result as shown while CKDT marks it open, and no CKDT verdict rests on DTAT. CKDT Sections 23 and 50 still describe DTAT draft 3.
+**Rule.** No DTAT verdict counts a CKDT result as shown while CKDT marks it open, and no CKDT verdict rests on DTAT.
 
 ---
 
