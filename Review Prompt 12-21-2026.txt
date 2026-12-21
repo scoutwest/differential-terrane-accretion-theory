@@ -1,0 +1,27 @@
+Review "C:\Users\Ray\Documents\Global Flood Models\Differential Terrane Accretion Theory (DTAT)" for possible simplifications, and look for simple, elegant, factual ways around the blockers that threaten the model.
+
+Read first:
+- Sections 49 and 50 of "C:\Users\Ray\Documents\Global Flood Models\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md". They hold the current CKDT model and how DTAT fits it.
+- DTAT Sections 7.5 and 8.1, which were redone on 2026-12-21.
+
+What to do:
+1. Test this idea first: crust stretched thin at the margins sank, and that same crust piled up into the mountain belts. Check whether the crust missing from the margins matches the extra crust in the belts. If it works, one process could explain the submerged third, the mountains and the missing energy.
+2. Find dead ends, dead weight, false tests, and anything that doesn't help find elegant solutions. Move them to a separate Dead Ends file, with the reason and what would bring each one back.
+3. Look for open problems that are really the same problem, and merge them.
+4. Rewrite the opening Status paragraph so it describes only the current model.
+5. Update the images to match.
+
+Rules:
+- Keep section numbers unchanged.
+- Don't use deep-time ages, or starting conditions that can't be checked.
+- State failures and limits plainly. Don't claim more than the numbers show.
+- Keep the Author, Contact and Copyright lines.
+
+Already decided:
+- Cold cratons did not have to sink. It is enough that they were covered because they stood low.
+- Serpentinite is retired.
+
+Not decided yet (ask me if this line is still here):
+- Does the full separation of the continents (about 3,800 km) have to happen during the Flood, or can it be left out of DTAT?
+
+Commit and push when finished.
