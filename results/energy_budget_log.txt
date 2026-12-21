@@ -1,31 +1,14 @@
-TODAY (ETOPO 2022 bedrock on the Hasterok provinces)
-  crust covers 41.3% of the Earth (expected 41.3%); 33.3% of it is below sea level (expected 33.3%)
-  mean height: all 100 m; dry part 650 m; submerged part -1002 m; cratons and shields 368 m (25.5% of the area)
+NEEDED, 1e25 J
+  today's relief, by moving crust sideways: 2.03
+  slip over 300 km: 5.1 for each MPa of slip-layer resistance (1.0 at 0.2 MPa)
+  bending and breaking the crust: 0.17 for each MPa of average crust strength
 
-CHECK ON THE OLD 'NET OF WATER' STEP, per m2 for a 0.5 km drop
-  crust weight times drop: 4.81e+11 J; water that fills the gap: about 1.3e+09 J
-  the old step took off 1.77e+11 J, as if 35 km of water filled a 0.5 km gap
-
-RELEASED (crust weight x average drop x area), 1e25 J
-  rock 14% denser: average drop 180 m, all land sinks 3.6; cold cratons stay put 3.5
-     melting in the layer (CKDT 49.2) takes 26%; left for DTAT: 2.6-2.7
-     bare re-emergence: lift 67% of the area by 54 m on average: 0.4 to 0.7
-     today's heights: lift by 631 m on average: 4.5 (rigid keel, squeezed sideways) to 9.9 (floating)
-     candidate extra: submerged third ends at today's depth: 3.6 (thinned, floating, from sea level) to 6.9 (full weight)
-     TOTALS with slip: left for DTAT 2.6-2.7; bare re-emergence 1.4-5.8; today's heights 5.5-15.0; with the candidate extra 6.2-9.6
-     highest slip stress that bare re-emergence can afford over 300 km: 0.37 MPa
-  rock 10% denser: average drop 333 m, all land sinks 6.7; cold cratons stay put 5.9
-     melting in the layer (CKDT 49.2) takes 35%; left for DTAT: 3.9-4.4
-     bare re-emergence: lift 67% of the area by 144 m on average: 1.0 to 1.9
-     today's heights: lift by 783 m on average: 5.5 (rigid keel, squeezed sideways) to 12.0 (floating)
-     candidate extra: submerged third ends at today's depth: 3.6 (thinned, floating, from sea level) to 6.0 (full weight)
-     TOTALS with slip: left for DTAT 3.9-4.4; bare re-emergence 2.0-7.0; today's heights 6.6-17.1; with the candidate extra 7.4-10.4
-     highest slip stress that bare re-emergence can afford over 300 km: 0.38 MPa
-
-NEEDED FOR SLIP of 300 km over the non-craton crust, 1e25 J
-  at 0.2 MPa: 1.0
-  at 1 MPa: 5.1
-
-SLIP LAYER: highest viscosity that slides 300 km in time (stress = viscosity x speed / thickness)
-  74 days (0.047 m/s), 1 km layer: 2e+10 Pa s at 1 MPa, 4e+09 at 0.2 MPa
-  221 days (0.016 m/s), 1 km layer: 6e+10 Pa s at 1 MPa, 1e+10 at 0.2 MPa
+AVAILABLE, 1e25 J
+  rock 14% denser: average drop 180 m, water over average land 54 m; released 3.5-3.6; melting takes 26%; left 2.6-2.7
+     after today's relief 0.6-0.7 is left for friction and strength together
+     slip layer alone could resist with 0.11-0.13 MPa; crust alone could average 3-4 MPa
+     with the slip layer at 0.1 MPa the crust could average 0.4-0.9 MPa
+  rock 10% denser: average drop 333 m, water over average land 144 m; released 5.9-6.7; melting takes 35%; left 3.9-4.4
+     after today's relief 1.8-2.3 is left for friction and strength together
+     slip layer alone could resist with 0.36-0.46 MPa; crust alone could average 11-14 MPa
+     with the slip layer at 0.1 MPa the crust could average 7.8-10.8 MPa

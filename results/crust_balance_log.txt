@@ -1,0 +1,49 @@
+1. MATTER (1e8 km3). Missing = thinner than the reference, below sea level. Extra = thicker than the reference.
+  CRUST1.0: mean thickness 34.5 km; above water 39.2; submerged 25.3
+     reference low land, 0-100 m: 35.8 km. Missing, submerged 7.5; missing, all 8.9; extra, all 6.3; extra above 1 km 2.4; extra above 2 km 1.4; continents would have grown by 4%
+     reference low land, 0-610 m: 37.8 km. Missing, submerged 8.9; missing, all 11.3; extra, all 4.3; extra above 1 km 2.0; extra above 2 km 1.2; continents would have grown by 10%
+     reference cratons above water: 39.3 km. Missing, submerged 9.9; missing, all 13.2; extra, all 3.2; extra above 1 km 1.7; extra above 2 km 1.1; continents would have grown by 14%
+  Afonso 2019: mean thickness 33.4 km; above water 37.6; submerged 25.1
+     reference low land, 0-100 m: 33.3 km. Missing, submerged 6.1; missing, all 7.2; extra, all 7.5; extra above 1 km 2.9; extra above 2 km 1.5; continents would have grown by -0%
+     reference low land, 0-610 m: 35.7 km. Missing, submerged 7.6; missing, all 9.7; extra, all 4.9; extra above 1 km 2.3; extra above 2 km 1.3; continents would have grown by 7%
+     reference cratons above water: 37.3 km. Missing, submerged 8.6; missing, all 11.7; extra, all 3.6; extra above 1 km 2.0; extra above 2 km 1.2; continents would have grown by 12%
+
+2. WHERE (reference = low land 0-100 m), 1e8 km3: missing under water, extra above 1 km, ratio
+  Africa                 0.37 / 0.24 = 1.5   0.32 / 0.37 = 0.9
+  Antarctica             1.04 / 0.03 = 36.6   0.80 / 0.07 = 10.7
+  Asia                   0.41 / 1.39 = 0.3   0.27 / 1.61 = 0.2
+  Australia              0.70 / 0.00 = inf   0.60 / 0.00 = inf
+  Europe                 0.51 / 0.03 = 16.5   0.44 / 0.04 = 10.0
+  India and Middle East  0.14 / 0.14 = 1.0   0.12 / 0.20 = 0.6
+  North America          1.49 / 0.21 = 7.1   1.24 / 0.29 = 4.3
+  South America          0.58 / 0.35 = 1.7   0.48 / 0.31 = 1.5
+  Southeast Asia         0.89 / 0.01 = 61.3   0.69 / 0.03 = 25.3
+  Zealandia              1.24 / 0.00 = inf   1.04 / 0.00 = inf
+
+3. HOW FAR
+  CRUST1.0: ground above 1 km used up 6.73e+06 km2 = 81 km along 83,400 km of front; all extra crust 1.77e+07 km2 = 212 km
+     Tibet and Himalaya above 3 km: 2.72e+06 km2, 64 km thick, used up 2.14e+06 km2 = 855 km along a 2,500 km front
+  Afonso 2019: ground above 1 km used up 8.79e+06 km2 = 105 km along 83,400 km of front; all extra crust 2.24e+07 km2 = 268 km
+     Tibet and Himalaya above 3 km: 2.72e+06 km2, 63 km thick, used up 2.46e+06 km2 = 985 km along a 2,500 km front
+
+4. ENERGY of moving crust sideways from one even layer into today's thick and thin parts, floating, 1e25 J
+  from today's heights: 2.03 (thick parts 1.13, thin parts 0.91)
+  from CRUST1.0 thickness, no water: 4.34 (upper check; includes thickness differences that do not show as height)
+  from Afonso 2019 thickness, no water: 3.86 (upper check; includes thickness differences that do not show as height)
+  Every column costs energy, thin ones too. So stretching the margins does not pay for the belts.
+  bending and breaking the crust itself, CRUST1.0: 0.18 for each MPa of average crust strength
+  bending and breaking the crust itself, Afonso 2019: 0.16 for each MPa of average crust strength
+
+5. LEVEL. Moving floating crust sideways cannot change this average.
+  today's average level, water weight allowed for: +204 m against today's sea
+  at the height of the Flood all land is under water, so the average is below 0
+  CKDT rock 14% denser: sea starts 37 m above the average level and must end 204 m below it, a fall of 242 m
+     the deepened margins take in water: sea falls 158 m by itself (65%); left over 84 m
+     dry share of the crust 58% (today 67%); cratons and shields average 277 m, 76% dry (today 368 m, 85%); highest sampled ground 6284 m (today 6367)
+  CKDT rock 10% denser: sea starts 99 m above the average level and must end 204 m below it, a fall of 303 m
+     the deepened margins take in water: sea falls 140 m by itself (46%); left over 163 m
+     dry share of the crust 50% (today 67%); cratons and shields average 187 m, 66% dry (today 368 m, 85%); highest sampled ground 6204 m (today 6367)
+
+6. TIME TO FLOAT, a 1,000 km wide load: stiffest mantle that lets it settle (time = 4 pi x viscosity / (density x g x width))
+  221 days: 5e+16 Pa s
+  4,370 years: 4e+20 Pa s
