@@ -1,5 +1,5 @@
 """Draw the DTAT illustration set into ../images (PNG + SVG, numbered 01-08).
-Figures 03 and 07 were redrawn in draft 2; the draft 1 versions are Dead Ends
+Figures 03 and 07 were redrawn in drafts 2 and 3; the older versions are Dead Ends
 (DTAT Section 18) and are redrawn into ../images/dead_ends with --dead-ends.
 
 Numbers come from 'Differential Terrane Accretion Theory (DTAT).md' (sections cited per figure).
@@ -287,7 +287,7 @@ def fig07_dead_end():  # Dead End DE-1 (draft 1 figure 07)
 
 
 # ---------------------------------------------------------------- 03 (draft 2)
-def fig03():
+def fig03_draft2():
     fig, ax = plt.subplots(figsize=(13, 6.8))
     title(fig, "03  The sinking land releases about as much energy as rebuilding it needs",
           "Energy budget of the second half (hand arithmetic, Sections 7.5-7.6). Bars show ranges; units 10$^{25}$ J. B = 14 × 10$^{25}$ J.")
@@ -317,11 +317,11 @@ def fig03():
     ax.spines[["top", "right"]].set_visible(False)
     ax.text(0.98, 0.42, "Assumes nearly all the released energy\nbecomes motion; below about 50%\nthe upper end fails (7.5).",
             transform=ax.transAxes, ha="right", fontsize=10, color="#555555")
-    save(fig, "03_energy_budget")
+    save(fig, "03_energy_budget_draft2", sub="dead_ends")
 
 
 # ---------------------------------------------------------------- 07 (draft 2)
-def fig07():
+def fig07_draft2():
     fig, (a, b) = plt.subplots(1, 2, figsize=(14, 6.2), gridspec_kw={"width_ratios": [1, 1.2]})
     title(fig, "07  What accretion leaves open: new floor (if separation) and slip-zone heat",
           "Left: v2 Phase 6 (clean-room), Sections 8.3 and D12. Right: hand arithmetic, Sections 8.2 and 8.6.")
@@ -364,6 +364,74 @@ def fig07():
     fig.text(0.62, -0.04, "No latent heat (dehydration would relax the limit). Xenolith temperatures are post-Flood or time-of-eruption values (P10),\n"
              "so they show the range, not the pre-slide state. The fluid support the slip layer also needs is in Section 8.6.",
              ha="center", fontsize=9.5, color="#444")
+    save(fig, "07_serpentinite_heat_cap", sub="dead_ends")
+
+
+# ---------------------------------------------------------------- 03 (draft 3)
+def fig03():
+    fig, axs = plt.subplots(1, 2, figsize=(15, 6.4), sharey=True)
+    title(fig, "03  The sinking pays for the land's return, but not for today's heights",
+          "Section 7.5, scripts/energy_budget.py. Needs include 300 km of slip: the low end is 0.2 MPa, the high end 1 MPa.", ysub=0.925)
+    fig.subplots_adjust(top=0.80, left=0.21, right=0.98, wspace=0.06, bottom=0.17)
+    labels = ["Left for DTAT after melting", "Needed: land back above water", "Needed: land at today's heights",
+              "Candidate: plus the submerged\nthird sinking to today's depth"]
+    cases = [("Rock 14% denser (average drop 180 m)", [(2.6, 2.7), (1.4, 5.8), (5.5, 15.0), (6.2, 9.6)]),
+             ("Rock 10% denser (average drop 333 m)", [(3.9, 4.4), (2.0, 7.0), (6.6, 17.1), (7.4, 10.4)])]
+    for ax, (name, vals) in zip(axs, cases):
+        ax.axvspan(0, vals[0][1], color="#dcebdf", zorder=0)
+        for i, ((lo, hi), c) in enumerate(zip(vals, (GOOD, WARN, BAD, "#a9cdb3"))):
+            ax.barh(i, hi - lo, left=lo, color=c, ec=INK, height=0.5, hatch="//" if i == 3 else None)
+            ax.text(hi + 0.3, i, f"{lo:g}-{hi:g}", va="center", fontsize=12, color=INK)
+        ax.set_title(name, fontsize=13)
+        ax.set_xlim(0, 20)
+        ax.set_ylim(3.6, -0.6)
+        ax.set_xlabel("Energy (10$^{25}$ J)", fontsize=12)
+        ax.spines[["top", "right"]].set_visible(False)
+    axs[0].set_yticks(range(4))
+    axs[0].set_yticklabels(labels, fontsize=12)
+    fig.text(0.5, 0.0, "Green band: what the sinking can pay for. Re-emergence fits inside it if the slip layer resists with less than about 0.4 MPa, assuming no losses.\n"
+             "Hatched: not shown to have happened in the Flood. Full separation (13-65) is off the chart.", ha="center", fontsize=10.5, color="#444")
+    save(fig, "03_energy_budget")
+
+
+# ---------------------------------------------------------------- 07 (draft 3)
+def fig07():
+    fig, (a, b) = plt.subplots(1, 2, figsize=(14, 6.2), gridspec_kw={"width_ratios": [1, 1.2]})
+    title(fig, "07  What accretion leaves open: new floor (if separation) and a runny enough slip layer",
+          "Left: v2 Phase 6 (clean-room), Sections 8.3 and D12. Right: hand arithmetic, Section 8.1.")
+    fig.subplots_adjust(top=0.80, wspace=0.35)
+    labels = ["Need: ocean floor on\ncontinent-bearing plates", "C1: uncovered if carried\nfloor goes back to Pangea",
+              "Transitional provinces\n(stranded continent)"]
+    vals = [1.64, 1.08, 0.38]
+    a.barh(labels, vals, color=["#9aa7b3", BAD, SEA], ec=INK)
+    for i, v in enumerate(vals):
+        a.text(v + 0.03, i, f"{v:.2f}×10$^8$ km$^2$", va="center", fontsize=11)
+    a.set_xlim(0, 2.5)
+    a.set_ylim(2.6, -0.5)
+    a.set_xlabel("Area (10$^8$ km$^2$)")
+    a.spines[["top", "right"]].set_visible(False)
+    a.set_title("H9, only if separation is in the Flood (D12):\n66% of the need is uncovered (302 × the H1 limit)", fontsize=11)
+
+    h = [1, 10, 100, 1000, 3000]                                # m
+    v = [3e5 / (n * 86400) for n in (74, 221)]                  # m/s for 300 km
+    b.fill_between(h, 1e2, [0.4e6 * x / v[0] for x in h], color="#cfe6d5", lw=0)
+    b.plot(h, [0.4e6 * x / v[0] for x in h], color=GOOD, lw=2.6)
+    b.plot(h, [0.4e6 * x / v[1] for x in h], color=GOOD, lw=2.6, ls="--")
+    b.text(150, 1.3e10, "221 days", fontsize=10.5, ha="right", va="bottom", color=INK)
+    b.text(250, 6e8, "74 days", fontsize=10.5, ha="left", va="top", color=INK)
+    b.text(60, 1e5, "runny enough to slide 300 km\nat 0.4 MPa or less", fontsize=11.5, ha="center", color=INK)
+    b.axhline(1e16, color=BAD, lw=2.4)
+    b.text(1.2, 1.6e16, "lowest figure found for weak solid crust\n(an upper bound, Tibet; CKDT DE-18)", fontsize=10.5, va="bottom", color=INK)
+    b.set_xscale("log")
+    b.set_yscale("log")
+    b.set_xlim(1, 3000)
+    b.set_ylim(1e3, 1e18)
+    b.set_xlabel("Thickness of the slip layer (m)")
+    b.set_ylabel("Stiffness of the layer (viscosity, Pa s)")
+    b.set_title("The slip layer: creeping rock is far too stiff,\nso it needs melt or trapped fluid", fontsize=11)
+    b.spines[["top", "right"]].set_visible(False)
+    fig.text(0.5, -0.04, "Candidate: sheets of melt from CKDT's own reaction (Section 8.1). That the melt gathers into sheets is not shown.",
+             ha="center", fontsize=10.5, color="#444")
     save(fig, "07_what_accretion_leaves_open")
 
 
@@ -381,13 +449,13 @@ def fig08():
 
     ax.text(3.0, 7.7, "CKDT (first half: sinking)", ha="center", fontsize=14, fontweight="bold", color=KEEL)
     ax.text(11.0, 7.7, "DTAT (second half: accretion)", ha="center", fontsize=14, fontweight="bold", color=SLIP)
-    box(0.4, 6.2, 5.2, 1.0, "Submergence: collapse of the Moho layer\n(modes G, S, X, F); keels stay in place", "#f3d7d3")
+    box(0.4, 6.2, 5.2, 1.0, "Submergence: collapse of the Moho layer\n(one mechanism, CKDT 49); keels stay in place", "#f3d7d3")
     box(0.4, 4.9, 5.2, 1.0, "Constraints: heat budget B (1.4×10$^{26}$ J),\nwater budget H6, H1-H5, H9-H11", "#d6ead9")
-    box(0.4, 3.6, 5.2, 1.0, "Energy: the drop releases 6-10×10$^{25}$ J\n(also wanted as cascade heat, O20)", "#f6e6c4")
-    box(0.4, 2.3, 5.2, 1.0, "Candidate slip layer:\nserpentinite layer at the crust base", "#f6e6c4")
+    box(0.4, 3.6, 5.2, 1.0, "Energy: 2.6-4.4×10$^{25}$ J left after melting\n(some also wanted as cascade heat, O20)", "#f6e6c4")
+    box(0.4, 2.3, 5.2, 1.0, "Candidate slip layer:\nmelt from the hornblende reaction", "#f6e6c4")
     box(8.4, 6.2, 5.2, 1.0, "Fragments: 647 + 136 provinces; nine-block fit\n(631 of 647 fit)", "#d6ead9")
     box(8.4, 4.9, 5.2, 1.0, "Accretion over fixed keels; T1: cratons near\ntheir keels (67-70% vs 36-42% random)", "#f6e6c4")
-    box(8.4, 3.6, 5.2, 1.0, "Accretion needs 4-10×10$^{25}$ J;\nfull separation (D12) not covered", "#f6e6c4")
+    box(8.4, 3.6, 5.2, 1.0, "Needs 1.4-7×10$^{25}$ J to re-emerge,\n5.5-17 for today's heights (not covered)", "#f6e6c4")
     box(8.4, 2.3, 5.2, 1.0, "Uplift by isostasy (0.15-1 km per km added);\npeaks by Day 224; 33.3% stays submerged", "#f6e6c4")
     arrow(ax, (5.7, 6.7), (8.3, 6.7), color=KEEL, lw=2.4)
     ax.text(7.0, 6.85, "submerged land", ha="center", fontsize=9.5)
@@ -396,7 +464,7 @@ def fig08():
     arrow(ax, (5.7, 4.1), (8.3, 4.1), color=KEEL, lw=2.4)
     ax.text(7.0, 4.25, "energy", ha="center", fontsize=9.5)
     arrow(ax, (5.7, 2.8), (8.3, 2.8), color=KEEL, lw=2.4, style="<|-|>")
-    ax.text(7.0, 2.95, "which side slips?", ha="center", fontsize=9.5)
+    ax.text(7.0, 2.95, "hot land slides", ha="center", fontsize=9.5)
     box(0.4, 0.4, 13.2, 1.3, "Shared and open:  energy transfer and timing (D14)  ·  craton re-emergence (D13)  ·  slip-layer fluid support (D1)\n"
         "ocean-floor sinking (D15)  ·  separation and new floor, only if in the Flood (D12, H9)\norder of events (D10)  ·  accretion paths (D5)  ·  lasting uplift (D4)",
         "#f3d7d3", fs=10.5)
@@ -406,7 +474,7 @@ def fig08():
 import sys
 figs = [fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08]
 if "--dead-ends" in sys.argv:  # redraw the draft 1 figures kept under images/dead_ends (DTAT Section 18)
-    figs = [fig03_dead_end, fig07_dead_end]
+    figs = [fig03_dead_end, fig07_dead_end, fig03_draft2, fig07_draft2]
 for f in figs:
     f()
 print("done")
