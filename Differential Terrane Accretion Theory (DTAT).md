@@ -4,6 +4,10 @@
 **Companion theory:** Cascading Keel Decoupling Theory (CKDT), `..\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md`. CKDT supplies the first half (submergence by collapse of the Moho layer, the water and the heat constraints). DTAT supplies the second half (accretion, collision, uplift and re-emergence). The interface is in Section 12.
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
+**Author:** Ray White  
+**Contact:** strdtime@hotmail.com  
+**Copyright 2026. All Rights Reserved.**
+
 ---
 
 ## 1. Purpose and goal
