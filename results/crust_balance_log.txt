@@ -40,9 +40,17 @@
   CKDT rock 14% denser: sea starts 37 m above the average level and must end 204 m below it, a fall of 242 m
      the deepened margins take in water: sea falls 158 m by itself (65%); left over 84 m
      dry share of the crust 58% (today 67%); cratons and shields average 277 m, 76% dry (today 368 m, 85%); highest sampled ground 6284 m (today 6367)
+     if water goes back into the rock (groundwater only, 2.26e+07 km3): sea falls 40 m more; left over 43 m; dry share 62%
+     if water goes back into the rock (all released water, low, 2.80e+07 km3): sea falls 50 m more; left over 34 m; dry share 63%
+     if water goes back into the rock (all released water, middle, 3.35e+07 km3): sea falls 60 m more; left over 24 m; dry share 64%
+     if water goes back into the rock (all released water, high, 3.90e+07 km3): sea falls 70 m more; left over 14 m; dry share 65%
   CKDT rock 10% denser: sea starts 99 m above the average level and must end 204 m below it, a fall of 303 m
      the deepened margins take in water: sea falls 140 m by itself (46%); left over 163 m
      dry share of the crust 50% (today 67%); cratons and shields average 187 m, 66% dry (today 368 m, 85%); highest sampled ground 6204 m (today 6367)
+     if water goes back into the rock (groundwater only, 2.26e+07 km3): sea falls 39 m more; left over 125 m; dry share 54%
+     if water goes back into the rock (all released water, low, 2.80e+07 km3): sea falls 48 m more; left over 115 m; dry share 55%
+     if water goes back into the rock (all released water, middle, 3.35e+07 km3): sea falls 58 m more; left over 106 m; dry share 56%
+     if water goes back into the rock (all released water, high, 3.90e+07 km3): sea falls 67 m more; left over 96 m; dry share 57%
 
 6. TIME TO FLOAT, a 1,000 km wide load: stiffest mantle that lets it settle (time = 4 pi x viscosity / (density x g x width))
   221 days: 5e+16 Pa s

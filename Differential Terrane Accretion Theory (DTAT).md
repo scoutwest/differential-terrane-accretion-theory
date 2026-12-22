@@ -1,6 +1,6 @@
 # Differential Terrane Accretion Theory (DTAT): rebuilding the land in the second half of a young-earth Flood model
 
-**Status:** Draft 4 (2026-12-21). DTAT is the second half of the Flood. CKDT has put the land under water. In DTAT the crust then slides sideways on a weak layer at its base, over keels that stay in place. **One edge of a sliding piece stretches thin and stays under water; the other piles up into mountains.** As the thin edges deepen they take in water, so the sea falls and the rest of the land comes out. **What the numbers support:** the crust missing from the submerged margins is at least twice what the high ground needs, so no new crust, no new ocean floor and no separation of the continents is required (9.5). The same process gives about half to two-thirds of the fall in sea level (7.6). **What they do not:** the idea supplies no energy. Raising today's relief costs 2.0×10²⁵ J, out of the 2.6-4.4×10²⁵ J that CKDT's sinking leaves, which fits only if the slip layer and the crust itself are very weak (7.5). Asia's own margins are too small to have supplied Tibet. Five problems are open (Section 13). Nothing here shows that it happened.
+**Status:** Draft 4 (2026-12-21). DTAT is the second half of the Flood. CKDT has put the land under water. In DTAT the crust then slides sideways on a weak layer at its base, over keels that stay in place. **One edge of a sliding piece stretches thin and stays under water; the other piles up into mountains.** As the thin edges deepen they take in water, so the sea falls and the rest of the land comes out. **What the numbers support:** the crust missing from the submerged margins is at least twice what the high ground needs, so no new crust, no new ocean floor and no separation of the continents is required (9.5). The same process gives about half to two-thirds of the fall in sea level, and released water going back into the ground gives more (7.6). **What they do not:** the idea supplies no energy. Raising today's relief costs 2.0×10²⁵ J, out of the 2.6-4.4×10²⁵ J that CKDT's sinking leaves, which fits only if the slip layer and the crust itself are very weak (7.5). Asia's own margins are too small to have supplied Tibet. Five problems are open (Section 13). Nothing here shows that it happened.
 **Companion theory:** Cascading Keel Decoupling Theory (CKDT), `..\Cascading Keel Decoupling Theory (CKDT)\Cascading Keel Decoupling Theory (CKDT).md`. It supplies the first half. The interface is in Section 12.
 **Dropped ideas:** `DTAT Dead Ends.md`, with the reason and what would bring each back. **Check it before starting new work.** Section numbers never change.
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
@@ -114,7 +114,7 @@ The 33.3% includes continental shelves and flooded interiors. (v1's figure of 18
 ### 6.3 How the waters recede (rewritten 2026-12-21)
 Earlier drafts said the sea does not have to fall, because the land rises. **That is wrong** (DE-15). Floating crust that is only moved sideways keeps the same average level: what one place gains, another loses. Today's average, allowing for the weight of the water, is 204 m above the sea. While all land was covered it was below the sea. So the sea must fall against the average land, whatever the land does.
 
-Accretion causes about half to two-thirds of that fall itself, because the stretched margins sink and take in water (7.6). The order also suits Genesis 8: the thickest belts break the surface first and the low land last. That order is expected, not modelled.
+Accretion causes about half to two-thirds of that fall itself, because the stretched margins sink and take in water (7.6). Water that goes back into the ground gives another 39-60 m. The order also suits Genesis 8: the thickest belts break the surface first and the low land last. That order is expected, not modelled.
 
 ### 6.4 What the second half must do (requirements)
 | # | Requirement | Status |
@@ -175,16 +175,21 @@ Start with level land under CKDT's depth of water. Give it today's relief, keep 
 |---|---|---|
 | Sea must fall against average land | 242 m | 303 m |
 | **Falls by itself as the margins deepen** | **158 m (65%)** | **140 m (46%)** |
-| **Still to be found (D15)** | **84 m** | **163 m** |
-| Crust dry at that point (today 67%) | 58% | 50% |
-| Mean height of cratons and shields (today 368 m) | 277 m | 187 m |
-| Highest sampled ground (today 6,367 m) | 6,284 m | 6,204 m |
+| Left after that | 84 m | 163 m |
+| **Falls as the released water goes back into the rock** | **40-60 m** | **39-58 m** |
+| **Still to be found (D15)** | **24-43 m** | **106-125 m** |
+| Crust dry before the water goes back (today 67%) | 58% | 50% |
+| Crust dry after it (today 67%) | 62-64% | 54-56% |
+| Mean height of cratons and shields, before the water goes back (today 368 m) | 277 m | 187 m |
+| Highest sampled ground, before the water goes back (today 6,367 m) | 6,284 m | 6,204 m |
 
 ![What is left open](images/07_what_accretion_leaves_open.png)
 
 **Reading.** One process gives the submerged margins, the mountains and about half to two-thirds of the recession. It does not give all of it.
 
-**For the rest (candidate, D15):** the ocean floor sinks by roughly the missing 84-163 m. No mechanism or trigger is known. A larger Pangea does not help (DE-8), and the submerged third as an energy source is DE-11.
+**The water goes back (added 2026-12-22).** CKDT's Flood water includes about 2.3×10⁷ km³ of groundwater, and that figure is the amount in the ground **today** (CKDT 35). So if it came out in the Flood, it has since gone back in. That is bookkeeping, not a new assumption. The low end of each range counts groundwater only. The high end also returns the ocean-crust water (3.35×10⁷ km³ in all), whose size CKDT only assumes. **Not shown:** how fast it soaked in. If that took longer than the 221 days, this part of the fall came after the Flood year.
+
+**For the rest (candidate, D15):** the ocean floor sinks by roughly the missing 24-43 m (rock 14% denser) or 106-125 m (10%). No mechanism or trigger is known. A larger Pangea does not help (DE-8), and the submerged third as an energy source is DE-11.
 
 **Limits.** Today's relief is put in by hand, so this checks that the levels fit; it does not predict the relief (R4). It rests on CKDT's invented pre-Flood heights (mean 200 m) and on 3.35×10⁷ km³ of released water. Today's ice sheets are not allowed for; their water and their weight nearly cancel (about 10 m, rough estimate). Heights are sampled every 0.25°, so the highest peaks are missed.
 
@@ -339,7 +344,7 @@ Thirteen entries became five. Old numbers are kept.
 | ID | Problem | What it now covers | What would settle it |
 |----|---------|--------------------|----------------------|
 | **D1** | **Weakness.** Slip layer below about 0.11-0.46 MPa, and crust that breaks at a few MPa on average, both from one small energy surplus | Old D1; the size half of D14 | Whether 1-5% melt gathers into sheets in days to months. **Fails if** it stays scattered between grains |
-| **D15** | **Level.** The last 84-163 m of sea-level fall | Old D13 (cratons' return), D6 (33.3% submerged), D15 (ocean floor), and "today's heights" from D14 | A reason for the ocean floor to sink by that much in the second half. **Fails if** none exists |
+| **D15** | **Level.** The last 24-125 m of sea-level fall (was 84-163 m, before counting the water that goes back into the ground, 7.6) | Old D13 (cratons' return), D6 (33.3% submerged), D15 (ocean floor), and "today's heights" from D14 | How fast groundwater refills, and a reason for the ocean floor to sink by what is left. Denser rock in CKDT shrinks the gap. **Fails if** none exists |
 | **D5** | **Paths.** Did crust from these margins reach these belts? | Old D5, D3 (cratons must stay near keels) | Trace each belt to a margin. **Fails if** Tibet cannot be supplied |
 | **D10** | **Timing.** The energy is released in the first half and spent in the second | Old D10; the transfer half of D14 | A store for it. Piling up during the sinking would avoid the need, but then peaks break the surface before Day 150 (DE-17) |
 | **D4** | **Floating in time.** Crust must settle in months; the mantle seems far too stiff | Old D4, turned round: a floating belt does last (9.4) | A mantle stiffness that does not rest on dates |
@@ -367,7 +372,7 @@ Most decisive first.
 1. **Floating in time (D4).** If the mantle cannot yield in months, belts, margins and sea level all fail together, and CKDT 49.6 with them.
 2. **The melt layer (D1).** Sourced stiffness of water-rich melt near 800 °C and 1 GPa, and how fast melt gathers.
 3. **Tibet's supply (D5).** Whether crust from India, Southeast Asia and their margins could reach it within about 1,000 km.
-4. **The last 84-163 m (D15).** Look for a reason the ocean floor would sink.
+4. **The last 24-125 m (D15).** How fast groundwater could refill, then a reason the ocean floor would sink by the rest.
 5. **Storage (D10).** Whether anything holds the energy from the first half to the second.
 
 ---

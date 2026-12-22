@@ -247,12 +247,14 @@ def fig07():
     title(fig, "07  What is left open: the last of the sea-level fall, and a weak enough slip layer",
           "Left: Section 7.6, results/crust_balance_log.txt. Right: Section 8.1.", ysub=0.92)
     fig.subplots_adjust(top=0.80, wspace=0.28)
-    for i, (n, own, left) in enumerate([("Rock 14% denser", 158, 84), ("Rock 10% denser", 140, 163)]):
+    for i, (n, own, back, left, need) in enumerate([("Rock 14% denser", 158, 60, 24, 242), ("Rock 10% denser", 140, 58, 106, 303)]):
         a.bar(i, own, 0.8, color=SEA)
-        a.bar(i, left, 0.8, bottom=own, color="white", ec=BAD, hatch="//", lw=1.5)
+        a.bar(i, back, 0.8, bottom=own, color="#9cc4e0")
+        a.bar(i, left, 0.8, bottom=own + back, color="white", ec=BAD, hatch="//", lw=1.5)
+        a.text(i, own + back / 2, f"{back} m: released water\ngoes back into the ground", ha="center", va="center", fontsize=11)
         a.text(i, own / 2, f"{own} m\nmargins deepen\nand take in water", ha="center", va="center", fontsize=12, color="white")
-        a.text(i, own + left / 2, f"{left} m: no source shown", ha="center", va="center", fontsize=12, bbox=dict(fc="white", ec="none", pad=2))
-        a.text(i, own + left + 6, f"{own + left} m needed", ha="center", fontsize=12)
+        a.text(i, own + back + left / 2, f"{left} m: no source shown", ha="center", va="center", fontsize=11, bbox=dict(fc="white", ec="none", pad=1))
+        a.text(i, own + back + left + 6, f"{need} m needed", ha="center", fontsize=12)
     a.set_xticks([0, 1])
     a.set_xticklabels(["Rock 14% denser", "Rock 10% denser"], fontsize=12)
     a.set_xlim(-0.5, 1.5)
@@ -301,7 +303,7 @@ def fig08():
     ax.text(11.0, 7.55, "DTAT (second half: accretion)", ha="center", fontsize=14, fontweight="bold", color=SLIP)
     rows = [("Land under water:\nthe layer at the base of the crust shrinks", R_, "The same crust, rearranged: margins lack\n6.1-7.5, high ground has 2.4-2.9 extra (10$^8$ km$^3$)", G_, "covered land"),
             ("Energy: 2.6-4.4 left after melting\n(10$^{25}$ J)", A_, "Needs 2.0 for today's relief (3.9-4.3 on a stricter\ncheck), plus friction and breaking the crust", A_, "energy"),
-            ("Water: 54-144 m over average land", A_, "Sea falls 140-158 m as margins deepen;\n84-163 m still to find", A_, "water"),
+            ("Water: 54-144 m over average land", A_, "Sea falls 140-158 m as margins deepen, 39-60 m\nas water returns to rock; 24-125 m still to find", A_, "water"),
             ("Melt from the hornblende reaction", A_, "Slip layer: must resist with less than\n0.11-0.46 MPa", A_, "weak layer")]
     for k, (l, lc, r, rc, m) in enumerate(rows):
         y = 6.2 - 1.3 * k
@@ -309,7 +311,7 @@ def fig08():
         box(8.4, y, 5.2, 1.0, r, rc)
         arrow(ax, (5.7, y + 0.5), (8.3, y + 0.5), color=KEEL, lw=2.4)
         ax.text(7.0, y + 0.65, m, ha="center", fontsize=10.5)
-    box(0.4, 0.3, 13.2, 1.5, "Five open problems\nWeakness (D1)  ·  Level: the last 84-163 m of sea-level fall (D15)\n"
+    box(0.4, 0.3, 13.2, 1.5, "Five open problems\nWeakness (D1)  ·  Level: the last 24-125 m of sea-level fall (D15)\n"
         "Paths: Asia's own margins are too small to supply Tibet (D5)\nTiming: energy released early, spent late (D10)  ·  Floating: can the mantle yield in time? (D4)", R_)
     save(fig, "08_dtat_ckdt_interface_and_open_problems")
 

@@ -76,20 +76,34 @@ p(f"  today's average level, water weight allowed for: {level.mean():+.0f} m aga
 p("  at the height of the Flood all land is under water, so the average is below 0")
 e = level - level.mean()                # relief with the water taken away, average 0 (m)
 SEA = (5.101e14 - AREA) / AREA          # area not covered by continental or transitional crust, per unit of crust
-for g, depth in ((14, 54), (10, 144)):  # m of water over average land at the height of the Flood (CKDT 49.6, results/energy_budget_log.txt)
-    s0 = depth * WET                    # sea against the average level, before the crust moves
-    lo, hi = -500.0, s0
-    for _ in range(60):                 # same water before and after; every column floats
+RETURNED = (("groundwater only", 2.26e7), ("all released water, low", 2.8e7), ("all released water, middle", 3.35e7),
+            ("all released water, high", 3.9e7))    # km3 that goes back into the rock (CKDT Section 35)
+
+
+def final_sea(s0, back=0.0):
+    """Sea level (m above the average crust level) once every column floats with today's relief.
+    back = water (km3) no longer in the sea. Heights here carry the factor WET, so the water does too."""
+    lo, hi = -900.0, s0
+    for _ in range(60):
         s1 = (lo + hi) / 2
-        if SEA * (s1 - s0) + np.maximum(s1 - e, 0).mean() - s0 > 0:
+        if SEA * (s1 - s0) + np.maximum(s1 - e, 0).mean() - s0 + WET * back * 1e9 / AREA > 0:
             hi = s1
         else:
             lo = s1
+    return s1
+
+
+for g, depth in ((14, 54), (10, 144)):  # m of water over average land at the height of the Flood (CKDT 49.6, results/energy_budget_log.txt)
+    s0 = depth * WET                    # sea against the average level, before the crust moves
+    s1 = final_sea(s0)                  # same water before and after
     need = s0 + level.mean()
     up = np.where(e > s1, e - s1, (e - s1) / WET)
     p(f"  CKDT rock {g}% denser: sea starts {s0:.0f} m above the average level and must end {level.mean():.0f} m below it, a fall of {need:.0f} m")
     p(f"     the deepened margins take in water: sea falls {s0 - s1:.0f} m by itself ({(s0 - s1) / need:.0%}); left over {need - s0 + s1:.0f} m")
     p(f"     dry share of the crust {np.mean(e > s1):.0%} (today {np.mean(~wet):.0%}); cratons and shields average {up[craton].mean():.0f} m, {np.mean(up[craton] > 0):.0%} dry (today {h[craton].mean():.0f} m, {np.mean(~wet[craton]):.0%}); highest sampled ground {up.max():.0f} m (today {h.max():.0f})")
+    for name, back in RETURNED:
+        s2 = final_sea(s0, back)
+        p(f"     if water goes back into the rock ({name}, {back:.2e} km3): sea falls {s1 - s2:.0f} m more; left over {need - s0 + s2:.0f} m; dry share {np.mean(e > s2):.0%}")
 p("\n6. TIME TO FLOAT, a 1,000 km wide load: stiffest mantle that lets it settle (time = 4 pi x viscosity / (density x g x width))")
 for name, sec in (("221 days", 221 * 86400), ("4,370 years", 4370 * 3.156e7)):
     p(f"  {name}: {sec * RHO_M * G * 1e6 / (4 * np.pi):.0e} Pa s")
