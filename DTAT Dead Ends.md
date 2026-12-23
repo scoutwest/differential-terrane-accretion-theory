@@ -5,7 +5,7 @@
 **Part A** lists the dead ends, with their original text. **Part B** keeps the original text of sections that were shortened, not rejected. Original text is unchanged except that headings are pushed down a level. Section numbers inside it are those of the draft it came from.
 
 **Author:** Ray White  
-**Contact:** strdtime@hotmail.com  
+**Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
 ---

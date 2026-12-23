@@ -6,7 +6,7 @@
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
 **Author:** Ray White  
-**Contact:** strdtime@hotmail.com  
+**Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
 ---
